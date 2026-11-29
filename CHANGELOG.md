@@ -20,6 +20,10 @@ The checks below are in the new area `ci-runtimes` and work for any repository, 
 - A version counts wherever warnahead finds it, including test matrices and example Dockerfiles the repository keeps. A finding says what the files use, not what a deployed service runs.
 - **Known limits.** In a job with two setup steps for the same language, only the last one is read; of a multi-line `python-version` input only the last line, and of a `.python-version` file only the first. A matrix list of unquoted version numbers is Unknown, because YAML can drop a trailing zero: quote the versions.
 
+#### Fix
+
+- **FVM pins with `@stable`.** FVM reads a pin written as `3.38.3@stable` in `.fvmrc` or `.fvm/fvm_config.json` as that exact release, and warnahead now does too, so the Flutter checks give a result instead of Unknown. Other channels (`3.38.3@beta`), a fork (`myfork/3.38.3`) and the same text in `subosito/flutter-action` or Codemagic stay Unknown.
+
 Every deadline in the dataset, each with its source: https://warnahead.pages.dev
 
 warnahead is an aid, not a guarantee. Not affiliated with or endorsed by Google, Apple, Expo or GitHub, or by the owners of the runtimes and Linux releases named here.
