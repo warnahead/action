@@ -1,5 +1,33 @@
 # Changelog
 
+## 0.3.0
+
+#### New area: ci-runtimes
+
+The checks below are in the new area `ci-runtimes` and work for any repository, not only app repositories. The CLI and the job summary show every area. The Action opens, updates or closes issues for `ci-runtimes`, and lets it fail the job, only when the workflow names it in the `areas` input:
+
+```yaml
+- uses: warnahead/action@v0
+  with:
+    areas: ci-runtimes
+```
+
+- **macOS Intel runner retirement.** GitHub: the x86_64 macOS label `macos-15-intel` is available until August 2027 (no day published yet), and after that the x86_64 architecture is not supported on GitHub Actions. A job on an Intel macOS label (`macos-15-intel`, `macos-15-large` and the other Intel labels) is a certain finding; `macos-15` and `macos-latest` are Arm64 and not affected. A self-hosted runner is not checked; a label that is not in warnahead's table of GitHub-hosted labels (a custom name, or an old label such as `macos-13`), or one from an expression or a matrix that is not static, gives Unknown with the reason. This is the one entry in the area that can open an issue (certain findings only) and, with `fail-within`, fail the job.
+- **Runtime and OS end-of-life dates**, each from the owner's own page as the primary source: Python, Ruby, Go, Eclipse Temurin, the Node.js images, and Debian, Ubuntu and Alpine releases. For Python, Ruby, Go, Eclipse Temurin and Node.js, endoflife.date is a second source. These are warnings: they show in the CLI output and the job summary, open no issue and never fail a build.
+- **Where versions are read.** Dockerfiles, for Docker official images matched by tag (`FROM` per stage, multi-stage builds; a version from an `ARG` default is inferred; an image pinned by digest only is Unknown, because its version needs a registry lookup; a tag with no minor version, such as `python:3`, and any image that is not a Docker official image from Docker Hub or one of its known mirrors give no result; a tag that names no OS release, such as `python:3.11-alpine`, gives the runtime but no OS result); the root `.gitlab-ci.yml` (each job's `image:` and the `default:` image; includes, local or remote, are not followed, so remote includes are not fetched); `.python-version`, `requires-python` and Poetry's python in `pyproject.toml`, `actions/setup-python`; `.ruby-version`, the `ruby` line of a `Gemfile`, `ruby/setup-ruby`; `go.mod` and `actions/setup-go`; Eclipse Temurin through `actions/setup-java` with `distribution: temurin`.
+- **Certain, inferred, Unknown.** An exact version is certain. A range is read at its floor and marked inferred, and a range with no lower bound is not used. The `toolchain` line of `go.mod`, or the `go` line when there is none, is a minimum, so it is inferred. A moving name such as `3.x`, `stable` or `head` is Unknown. Other Java distributions than Eclipse Temurin are not checked yet.
+- **Only versions with an entry.** Python before Python 3.9, Ruby before Ruby 3.1, Go before Go 1.22, Eclipse Temurin before Temurin 23 and Node.js images before Node.js 18 have no entry yet and show no finding.
+- A version counts wherever warnahead finds it, including test matrices and example Dockerfiles the repository keeps. A finding says what the files use, not what a deployed service runs.
+- **Known limits.** In a job with two setup steps for the same language, only the last one is read; of a multi-line `python-version` input only the last line, and of a `.python-version` file only the first. A matrix list of unquoted version numbers is Unknown, because YAML can drop a trailing zero: quote the versions.
+
+#### Fix
+
+- **FVM pins with `@stable`.** FVM reads a pin written as `3.38.3@stable` in `.fvmrc` or `.fvm/fvm_config.json` as that exact release, and warnahead now does too, so the Flutter checks give a result instead of Unknown. Other channels (`3.38.3@beta`), a fork (`myfork/3.38.3`) and the same text in `subosito/flutter-action` or Codemagic stay Unknown.
+
+Every deadline in the dataset, each with its source: https://warnahead.pages.dev
+
+warnahead is an aid, not a guarantee. Not affiliated with or endorsed by Google, Apple, Expo or GitHub, or by the owners of the runtimes and Linux releases named here.
+
 ## 0.2.0
 
 #### New area: deeper-mobile

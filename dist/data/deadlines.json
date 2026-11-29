@@ -391,6 +391,80 @@
       }
     },
     {
+      "applies_to": "GitHub-hosted jobs on a macOS Intel (x64) image, in any repository (macos-15-intel, macos-15-large, macos-26-intel, macos-26-large, macos-latest-large; table gha-runner-labels)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "breaks-ci",
+        "text": "The x86_64 macOS label macos-15-intel is available until August 2027, and after that date the x86_64 architecture will not be supported on GitHub Actions: no day published yet."
+      },
+      "detect": {
+        "affected": {
+          "fact": "gha.runnerImage",
+          "in": [
+            "macOS-15",
+            "macOS-26"
+          ]
+        },
+        "requires": []
+      },
+      "effective": "2027-08-31",
+      "extension": null,
+      "fix": [
+        {
+          "context": "github-actions",
+          "text": "Before August 2027, move these jobs to an Arm64 macOS label (macos-latest, macos-26 or macos-15), and check that the build and the tools it installs run on Apple silicon."
+        }
+      ],
+      "fix_effort": "a runs-on change per job, plus any x86_64-only tool the job installs",
+      "history": [
+        {
+          "change": "created",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "github-actions/macos-intel-retirement-2027",
+      "kind": "removal",
+      "platform": "github-actions",
+      "precision": "month",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "The new label will run on macOS 15 and will be available from now until August 2027.",
+          "retrieved": "2026-11-28",
+          "url": "https://github.com/actions/runner-images/issues/13045"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "This will be the last available x86_64 image from Actions, and after that date the x86_64 architecture will not be supported on GitHub Actions.",
+          "retrieved": "2026-11-28",
+          "url": "https://github.com/actions/runner-images/issues/13045"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "Notice of macOS x86_64 (Intel) architecture deprecation [Aug 2027]",
+          "retrieved": "2026-11-28",
+          "url": "https://github.com/opentoonz/opentoonz/issues/6132"
+        }
+      ],
+      "status": "announced",
+      "supersedes": null,
+      "tags": [
+        "ci",
+        "github-actions",
+        "macos"
+      ],
+      "timezone": "UTC",
+      "title": "macOS Intel (x86_64) runner images end",
+      "verification": {
+        "by": "guptaaman678",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-28"
+      }
+    },
+    {
       "applies_to": "Android apps that pin NDK 26.3.11579264 and are built on a GitHub-hosted image without it (the removal started on 2026-01-12 and took about 3 days). Gradle can install it during the build when its license is accepted; otherwise the build can fail.",
       "area": "deeper-mobile",
       "consequence": {
@@ -1824,6 +1898,871 @@
       }
     },
     {
+      "applies_to": "Dockerfile stages and GitLab CI jobs on a Docker official image whose tag names Alpine 3.21 or older (alpine:3.21, node:20-alpine3.19; table docker-base-images)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "Alpine Linux 3.21 support ended on 2026-11-01, and the older branches ended before it: the image gets no more security updates."
+      },
+      "detect": {
+        "affected": {
+          "fact": "container.os",
+          "in": [
+            "alpine-3.21",
+            "alpine-3.20",
+            "alpine-3.19",
+            "alpine-3.18",
+            "alpine-3.17",
+            "alpine-3.16",
+            "alpine-3.15",
+            "alpine-3.14",
+            "alpine-3.13",
+            "alpine-3.12",
+            "alpine-3.11",
+            "alpine-3.10",
+            "alpine-3.9",
+            "alpine-3.8",
+            "alpine-3.7",
+            "alpine-3.6",
+            "alpine-3.5",
+            "alpine-3.4",
+            "alpine-3.3",
+            "alpine-3.2",
+            "alpine-3.1",
+            "alpine-3.0"
+          ]
+        },
+        "requires": []
+      },
+      "effective": "2026-11-01",
+      "extension": null,
+      "fix": [
+        {
+          "context": "docker",
+          "text": "Move the image to a tag on a supported Alpine branch (3.22 or newer), and rebuild."
+        }
+      ],
+      "fix_effort": "a tag change per image, plus packages that changed between branches",
+      "history": [
+        {
+          "change": "created",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/alpine-3.21-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "3.21.0 &bull; 2026-11-01 main",
+          "retrieved": "2026-11-28",
+          "url": "https://alpinelinux.org/releases/"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "3.19.0 &bull; 2025-11-01 on request",
+          "retrieved": "2026-11-28",
+          "url": "https://alpinelinux.org/releases/"
+        }
+      ],
+      "status": "in-effect",
+      "supersedes": null,
+      "tags": [
+        "docker",
+        "alpine"
+      ],
+      "timezone": "UTC",
+      "title": "Alpine Linux 3.21 and older reach end of life",
+      "verification": {
+        "by": "guptaaman678",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-05"
+      }
+    },
+    {
+      "applies_to": "Dockerfile stages and GitLab CI jobs on a Docker official image whose tag names Alpine 3.22 (alpine:3.22, python:3.12-alpine3.22; table docker-base-images)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "Alpine Linux 3.22 support ends on 2027-05-01: after it, the image gets no more security updates."
+      },
+      "detect": {
+        "affected": {
+          "fact": "container.os",
+          "in": [
+            "alpine-3.22"
+          ]
+        },
+        "requires": []
+      },
+      "effective": "2027-05-01",
+      "extension": null,
+      "fix": [
+        {
+          "context": "docker",
+          "text": "Before May 2027, move the image to a tag on a newer Alpine branch, and rebuild."
+        }
+      ],
+      "fix_effort": "a tag change per image, plus packages that changed between branches",
+      "history": [
+        {
+          "change": "created",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/alpine-3.22-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "3.22.0 &bull; 2027-05-01 main",
+          "retrieved": "2026-11-28",
+          "url": "https://alpinelinux.org/releases/"
+        }
+      ],
+      "status": "announced",
+      "supersedes": null,
+      "tags": [
+        "docker",
+        "alpine"
+      ],
+      "timezone": "UTC",
+      "title": "Alpine Linux 3.22 reaches end of life",
+      "verification": {
+        "by": "guptaaman678",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-28"
+      }
+    },
+    {
+      "applies_to": "Dockerfile stages and GitLab CI jobs on a Docker official image whose tag names Alpine 3.23 (alpine:3.23, golang:1.26-alpine3.23; table docker-base-images)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "Alpine Linux 3.23 support ends on 2027-11-01: after it, the image gets no more security updates."
+      },
+      "detect": {
+        "affected": {
+          "fact": "container.os",
+          "in": [
+            "alpine-3.23"
+          ]
+        },
+        "requires": []
+      },
+      "effective": "2027-11-01",
+      "extension": null,
+      "fix": [
+        {
+          "context": "docker",
+          "text": "Before November 2027, move the image to a tag on a newer Alpine branch, and rebuild."
+        }
+      ],
+      "fix_effort": "a tag change per image, plus packages that changed between branches",
+      "history": [
+        {
+          "change": "created",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/alpine-3.23-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "3.23.0 &bull; 2027-11-01 main",
+          "retrieved": "2026-11-28",
+          "url": "https://alpinelinux.org/releases/"
+        }
+      ],
+      "status": "announced",
+      "supersedes": null,
+      "tags": [
+        "docker",
+        "alpine"
+      ],
+      "timezone": "UTC",
+      "title": "Alpine Linux 3.23 reaches end of life",
+      "verification": {
+        "by": "guptaaman678",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-28"
+      }
+    },
+    {
+      "applies_to": "Dockerfile stages and GitLab CI jobs on a Docker official image whose tag names Debian 11 (bullseye) or older (debian:11, python:3.11-slim-bullseye; tables docker-base-images and container-os-releases)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "Debian 11 bullseye Long Term Support ended on 2026-08-31, and the older releases ended before it: the image gets no more security updates."
+      },
+      "detect": {
+        "affected": {
+          "fact": "container.os",
+          "in": [
+            "debian-11",
+            "debian-10",
+            "debian-9"
+          ]
+        },
+        "requires": []
+      },
+      "effective": "2026-08-31",
+      "extension": null,
+      "fix": [
+        {
+          "context": "docker",
+          "text": "Move the image to a tag on Debian 12 (bookworm) or 13 (trixie), and rebuild."
+        }
+      ],
+      "fix_effort": "a tag change per image, plus packages that changed between releases",
+      "history": [
+        {
+          "change": "created",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/debian-11-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "two years of Long Term Support (LTS), until August 31st, 2026.",
+          "retrieved": "2026-11-28",
+          "url": "https://www.debian.org/releases/bullseye/"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Debian 11 has been superseded by Debian 12 (bookworm).",
+          "retrieved": "2026-11-28",
+          "url": "https://www.debian.org/releases/bullseye/"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Debian 10 has been superseded by Debian 11 (bullseye).",
+          "retrieved": "2026-11-28",
+          "url": "https://www.debian.org/releases/buster/"
+        }
+      ],
+      "status": "in-effect",
+      "supersedes": null,
+      "tags": [
+        "docker",
+        "debian"
+      ],
+      "timezone": "UTC",
+      "title": "Debian 11 (bullseye) and older reach end of life",
+      "verification": {
+        "by": "guptaaman678",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-05"
+      }
+    },
+    {
+      "applies_to": "Dockerfile stages and GitLab CI jobs on a Docker official image whose tag names Debian 12 (debian:12, debian:bookworm, node:20-bookworm-slim; tables docker-base-images and container-os-releases)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "Debian 12 bookworm Long Term Support ends on 2028-06-30: after it, the image gets no more security updates."
+      },
+      "detect": {
+        "affected": {
+          "fact": "container.os",
+          "in": [
+            "debian-12"
+          ]
+        },
+        "requires": []
+      },
+      "effective": "2028-06-30",
+      "extension": null,
+      "fix": [
+        {
+          "context": "docker",
+          "text": "Before June 2028, move the image to a tag on Debian 13 (trixie), and rebuild."
+        }
+      ],
+      "fix_effort": "a tag change per image, plus packages that changed between releases",
+      "history": [
+        {
+          "change": "created",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/debian-12-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "bookworm benefits from Long Term Support (LTS) until 30th June, 2028.",
+          "retrieved": "2026-11-28",
+          "url": "https://www.debian.org/releases/bookworm/"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Debian 12 has been superseded by Debian 13 (trixie).",
+          "retrieved": "2026-11-28",
+          "url": "https://www.debian.org/releases/bookworm/"
+        }
+      ],
+      "status": "announced",
+      "supersedes": null,
+      "tags": [
+        "docker",
+        "debian"
+      ],
+      "timezone": "UTC",
+      "title": "Debian 12 (bookworm) reaches end of life",
+      "verification": {
+        "by": "guptaaman678",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-28"
+      }
+    },
+    {
+      "applies_to": "Projects whose Java is Eclipse Temurin 23 (actions/setup-java with distribution temurin, a Gradle toolchain with vendor ADOPTIUM, a temurin .java-version, or an eclipse-temurin Docker image)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End of availability since March 2025 on the Eclipse Temurin support page: no more Temurin updates for Java 23."
+      },
+      "detect": {
+        "affected": {
+          "fact": "java.temurin",
+          "semverSatisfies": "23.x"
+        },
+        "requires": []
+      },
+      "effective": "2025-03-31",
+      "extension": null,
+      "fix": [
+        {
+          "context": "java",
+          "text": "Move to Eclipse Temurin 25 (LTS) or a later LTS release."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/eclipse-temurin-23-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "month",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Java 23 | Sep 2024 | Jan 2025 | jdk-23.0.2+7 | EOSL[2] | Mar 2025",
+          "retrieved": "2026-11-28",
+          "url": "https://adoptium.net/support/"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "23 2024-09-17 false true 2025-03-18",
+          "retrieved": "2026-11-28",
+          "url": "https://endoflife.date/api/v1/products/eclipse-temurin"
+        }
+      ],
+      "status": "in-effect",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "eclipse-temurin"
+      ],
+      "timezone": "UTC",
+      "title": "Eclipse Temurin 23 reached end of availability",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-05"
+      }
+    },
+    {
+      "applies_to": "Projects whose Java is Eclipse Temurin 24 (actions/setup-java with distribution temurin, a Gradle toolchain with vendor ADOPTIUM, a temurin .java-version, or an eclipse-temurin Docker image)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End of availability since September 2025 on the Eclipse Temurin support page: no more Temurin updates for Java 24."
+      },
+      "detect": {
+        "affected": {
+          "fact": "java.temurin",
+          "semverSatisfies": "24.x"
+        },
+        "requires": []
+      },
+      "effective": "2025-09-30",
+      "extension": null,
+      "fix": [
+        {
+          "context": "java",
+          "text": "Move to Eclipse Temurin 25 (LTS) or a later LTS release."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/eclipse-temurin-24-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "month",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Java 24 | Mar 2025 | Jul 2025 | jdk-24.0.2+12 | EOSL[2] | Sep 2025",
+          "retrieved": "2026-11-28",
+          "url": "https://adoptium.net/support/"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "24 2025-03-20 false true 2025-09-22",
+          "retrieved": "2026-11-28",
+          "url": "https://endoflife.date/api/v1/products/eclipse-temurin"
+        }
+      ],
+      "status": "in-effect",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "eclipse-temurin"
+      ],
+      "timezone": "UTC",
+      "title": "Eclipse Temurin 24 reached end of availability",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-05"
+      }
+    },
+    {
+      "applies_to": "Projects whose Java is Eclipse Temurin 26 (actions/setup-java with distribution temurin, a Gradle toolchain with vendor ADOPTIUM, a temurin .java-version, or an eclipse-temurin Docker image)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End of availability since September 2026 on the Eclipse Temurin support page: no more Temurin updates for Java 26."
+      },
+      "detect": {
+        "affected": {
+          "fact": "java.temurin",
+          "semverSatisfies": "26.x"
+        },
+        "requires": []
+      },
+      "effective": "2026-09-30",
+      "extension": null,
+      "fix": [
+        {
+          "context": "java",
+          "text": "Move to the next Eclipse Temurin feature release or to a supported LTS release."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/eclipse-temurin-26-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "month",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Java 26 | Mar 2026 | Aug 2026 | jdk-26.0.2.1+1 | EOSL[2] | Sep 2026",
+          "retrieved": "2026-11-28",
+          "url": "https://adoptium.net/support/"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "26 2026-03-23 false true 2026-09-22",
+          "retrieved": "2026-11-28",
+          "url": "https://endoflife.date/api/v1/products/eclipse-temurin"
+        }
+      ],
+      "status": "in-effect",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "eclipse-temurin"
+      ],
+      "timezone": "UTC",
+      "title": "Eclipse Temurin 26 reached end of availability",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-05"
+      }
+    },
+    {
+      "applies_to": "Projects whose Java is Eclipse Temurin 27 (actions/setup-java with distribution temurin, a Gradle toolchain with vendor ADOPTIUM, a temurin .java-version, or an eclipse-temurin Docker image)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End of availability in March 2027 on the Eclipse Temurin support page: no more Temurin updates for Java 27 after it."
+      },
+      "detect": {
+        "affected": {
+          "fact": "java.temurin",
+          "semverSatisfies": "27.x"
+        },
+        "requires": []
+      },
+      "effective": "2027-03-31",
+      "extension": null,
+      "fix": [
+        {
+          "context": "java",
+          "text": "Move to the next Eclipse Temurin feature release or to a supported LTS release."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/eclipse-temurin-27-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "month",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Java 27 | Sep 2026 | Nov 2026 | jdk-27.0.1.1+4 | Jan 2027 | jdk-27.0.2 | Mar 2027",
+          "retrieved": "2026-11-28",
+          "url": "https://adoptium.net/support/"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "27 2026-09-22 false false 2027-03-23",
+          "retrieved": "2026-11-28",
+          "url": "https://endoflife.date/api/v1/products/eclipse-temurin"
+        }
+      ],
+      "status": "announced",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "eclipse-temurin"
+      ],
+      "timezone": "UTC",
+      "title": "Eclipse Temurin 27 reaches end of availability",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-28"
+      }
+    },
+    {
+      "applies_to": "Projects whose Go version (go.mod go or toolchain line, actions/setup-go, or a golang Docker image) is 1.22",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "Unsupported since 2025-02-11, when the second newer Go major was released: no more security fixes."
+      },
+      "detect": {
+        "affected": {
+          "fact": "go.version",
+          "semverSatisfies": "1.22.x"
+        },
+        "requires": []
+      },
+      "effective": "2025-02-11",
+      "extension": null,
+      "fix": [
+        {
+          "context": "go",
+          "text": "Move to Go 1.27 or later."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/go-1.22-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "go1.24.0 (released 2025-02-11)",
+          "retrieved": "2026-11-28",
+          "url": "https://go.dev/doc/devel/release"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Each major Go release is supported until there are two newer major releases.",
+          "retrieved": "2026-11-28",
+          "url": "https://go.dev/doc/devel/release"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "1.22 2024-02-06 false true 2025-02-11",
+          "retrieved": "2026-11-28",
+          "url": "https://endoflife.date/api/v1/products/go"
+        }
+      ],
+      "status": "in-effect",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "go"
+      ],
+      "timezone": "UTC",
+      "title": "Go 1.22 reached end of support",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-05"
+      }
+    },
+    {
+      "applies_to": "Projects whose Go version (go.mod go or toolchain line, actions/setup-go, or a golang Docker image) is 1.23",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "Unsupported since 2025-08-12, when the second newer Go major was released: no more security fixes."
+      },
+      "detect": {
+        "affected": {
+          "fact": "go.version",
+          "semverSatisfies": "1.23.x"
+        },
+        "requires": []
+      },
+      "effective": "2025-08-12",
+      "extension": null,
+      "fix": [
+        {
+          "context": "go",
+          "text": "Move to Go 1.27 or later."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/go-1.23-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "go1.25.0 (released 2025-08-12)",
+          "retrieved": "2026-11-28",
+          "url": "https://go.dev/doc/devel/release"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Each major Go release is supported until there are two newer major releases.",
+          "retrieved": "2026-11-28",
+          "url": "https://go.dev/doc/devel/release"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "1.23 2024-08-13 false true 2025-08-12",
+          "retrieved": "2026-11-28",
+          "url": "https://endoflife.date/api/v1/products/go"
+        }
+      ],
+      "status": "in-effect",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "go"
+      ],
+      "timezone": "UTC",
+      "title": "Go 1.23 reached end of support",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-05"
+      }
+    },
+    {
+      "applies_to": "Projects whose Go version (go.mod go or toolchain line, actions/setup-go, or a golang Docker image) is 1.24",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "Unsupported since 2026-02-10, when the second newer Go major was released: no more security fixes."
+      },
+      "detect": {
+        "affected": {
+          "fact": "go.version",
+          "semverSatisfies": "1.24.x"
+        },
+        "requires": []
+      },
+      "effective": "2026-02-10",
+      "extension": null,
+      "fix": [
+        {
+          "context": "go",
+          "text": "Move to Go 1.27 or later."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/go-1.24-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "go1.26.0 (released 2026-02-10)",
+          "retrieved": "2026-11-28",
+          "url": "https://go.dev/doc/devel/release"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Each major Go release is supported until there are two newer major releases.",
+          "retrieved": "2026-11-28",
+          "url": "https://go.dev/doc/devel/release"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "1.24 2025-02-11 false true 2026-02-10",
+          "retrieved": "2026-11-28",
+          "url": "https://endoflife.date/api/v1/products/go"
+        }
+      ],
+      "status": "in-effect",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "go"
+      ],
+      "timezone": "UTC",
+      "title": "Go 1.24 reached end of support",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-05"
+      }
+    },
+    {
+      "applies_to": "Projects whose Go version (go.mod go or toolchain line, actions/setup-go, or a golang Docker image) is 1.25",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "Unsupported since 2026-08-19, when the second newer Go major was released: no more security fixes."
+      },
+      "detect": {
+        "affected": {
+          "fact": "go.version",
+          "semverSatisfies": "1.25.x"
+        },
+        "requires": []
+      },
+      "effective": "2026-08-19",
+      "extension": null,
+      "fix": [
+        {
+          "context": "go",
+          "text": "Move to Go 1.27 or later."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/go-1.25-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "go1.27.0 (released 2026-08-19)",
+          "retrieved": "2026-11-28",
+          "url": "https://go.dev/doc/devel/release"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Each major Go release is supported until there are two newer major releases.",
+          "retrieved": "2026-11-28",
+          "url": "https://go.dev/doc/devel/release"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "1.25 2025-08-12 false true 2026-08-19",
+          "retrieved": "2026-11-28",
+          "url": "https://endoflife.date/api/v1/products/go"
+        }
+      ],
+      "status": "in-effect",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "go"
+      ],
+      "timezone": "UTC",
+      "title": "Go 1.25 reached end of support",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-05"
+      }
+    },
+    {
       "applies_to": "Projects whose Node.js version (engines, .nvmrc, .node-version, setup-node or eas.json) is 18.x",
       "consequence": {
         "mode": "warning-only",
@@ -1878,6 +2817,70 @@
       ],
       "timezone": "UTC",
       "title": "Node.js 18 reached end of life",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-24",
+        "next_check": "2026-12-01"
+      }
+    },
+    {
+      "applies_to": "Dockerfile stages and GitLab CI jobs on the node Docker official image whose tag names Node.js 18 (table docker-base-images)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End-of-life since 2025-04-30 in the Node.js release schedule."
+      },
+      "detect": {
+        "affected": {
+          "fact": "container.runtime",
+          "in": [
+            "node-18"
+          ]
+        },
+        "requires": []
+      },
+      "effective": "2025-04-30",
+      "extension": null,
+      "fix": [
+        {
+          "context": "docker",
+          "text": "Move the image to node:26 or a later LTS line, and rebuild."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-24"
+        }
+      ],
+      "id": "runtime/nodejs-18-image-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "18.x | End-of-Life | Hydrogen | 2022-04-19 | 2022-10-25 | 2023-10-18 | 2025-04-30",
+          "retrieved": "2026-11-24",
+          "url": "https://github.com/nodejs/Release/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "18 (LTS) 2022-04-19 true 2022-10-25 true 2023-10-18 true 2025-04-30",
+          "retrieved": "2026-11-24",
+          "url": "https://endoflife.date/api/v1/products/nodejs"
+        }
+      ],
+      "status": "in-effect",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "nodejs"
+      ],
+      "timezone": "UTC",
+      "title": "Node.js 18 image reached end of life",
       "verification": {
         "by": "eol-generate",
         "last_verified": "2026-11-24",
@@ -1946,6 +2949,70 @@
       }
     },
     {
+      "applies_to": "Dockerfile stages and GitLab CI jobs on the node Docker official image whose tag names Node.js 20 (table docker-base-images)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End-of-life since 2026-04-30 in the Node.js release schedule."
+      },
+      "detect": {
+        "affected": {
+          "fact": "container.runtime",
+          "in": [
+            "node-20"
+          ]
+        },
+        "requires": []
+      },
+      "effective": "2026-04-30",
+      "extension": null,
+      "fix": [
+        {
+          "context": "docker",
+          "text": "Move the image to node:26 or a later LTS line, and rebuild."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-24"
+        }
+      ],
+      "id": "runtime/nodejs-20-image-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "20.x | End-of-Life | Iron | 2023-04-18 | 2023-10-24 | 2024-10-22 | 2026-04-30",
+          "retrieved": "2026-11-24",
+          "url": "https://github.com/nodejs/Release/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "20 (LTS) 2023-04-18 true 2023-10-24 true 2024-10-22 true 2026-04-30",
+          "retrieved": "2026-11-24",
+          "url": "https://endoflife.date/api/v1/products/nodejs"
+        }
+      ],
+      "status": "in-effect",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "nodejs"
+      ],
+      "timezone": "UTC",
+      "title": "Node.js 20 image reached end of life",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-24",
+        "next_check": "2026-12-01"
+      }
+    },
+    {
       "applies_to": "Projects whose Node.js version (engines, .nvmrc, .node-version, setup-node or eas.json) is 22.x",
       "consequence": {
         "mode": "warning-only",
@@ -2000,6 +3067,70 @@
       ],
       "timezone": "UTC",
       "title": "Node.js 22 reaches end of life",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-24",
+        "next_check": "2026-12-24"
+      }
+    },
+    {
+      "applies_to": "Dockerfile stages and GitLab CI jobs on the node Docker official image whose tag names Node.js 22 (table docker-base-images)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End-of-life on 2027-04-30 in the Node.js release schedule."
+      },
+      "detect": {
+        "affected": {
+          "fact": "container.runtime",
+          "in": [
+            "node-22"
+          ]
+        },
+        "requires": []
+      },
+      "effective": "2027-04-30",
+      "extension": null,
+      "fix": [
+        {
+          "context": "docker",
+          "text": "Move the image to node:26 or a later LTS line, and rebuild."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-24"
+        }
+      ],
+      "id": "runtime/nodejs-22-image-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "22.x | Maintenance LTS | Jod | 2024-04-24 | 2024-10-29 | 2025-10-21 | 2027-04-30",
+          "retrieved": "2026-11-24",
+          "url": "https://github.com/nodejs/Release/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "22 (LTS) 2024-04-24 true 2024-10-29 true 2025-10-21 false 2027-04-30",
+          "retrieved": "2026-11-24",
+          "url": "https://endoflife.date/api/v1/products/nodejs"
+        }
+      ],
+      "status": "announced",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "nodejs"
+      ],
+      "timezone": "UTC",
+      "title": "Node.js 22 image reaches end of life",
       "verification": {
         "by": "eol-generate",
         "last_verified": "2026-11-24",
@@ -2068,6 +3199,70 @@
       }
     },
     {
+      "applies_to": "Dockerfile stages and GitLab CI jobs on the node Docker official image whose tag names Node.js 23 (table docker-base-images)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End-of-life since 2025-06-01 in the Node.js release schedule."
+      },
+      "detect": {
+        "affected": {
+          "fact": "container.runtime",
+          "in": [
+            "node-23"
+          ]
+        },
+        "requires": []
+      },
+      "effective": "2025-06-01",
+      "extension": null,
+      "fix": [
+        {
+          "context": "docker",
+          "text": "Move the image to node:26 or a later LTS line, and rebuild."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-24"
+        }
+      ],
+      "id": "runtime/nodejs-23-image-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "23.x | End-of-Life | 2024-10-15 | - | 2025-04-01 | 2025-06-01",
+          "retrieved": "2026-11-24",
+          "url": "https://github.com/nodejs/Release/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "23 2024-10-16 false true 2025-04-01 true 2025-06-01",
+          "retrieved": "2026-11-24",
+          "url": "https://endoflife.date/api/v1/products/nodejs"
+        }
+      ],
+      "status": "in-effect",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "nodejs"
+      ],
+      "timezone": "UTC",
+      "title": "Node.js 23 image reached end of life",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-24",
+        "next_check": "2026-12-01"
+      }
+    },
+    {
       "applies_to": "Projects whose Node.js version (engines, .nvmrc, .node-version, setup-node or eas.json) is 24.x",
       "consequence": {
         "mode": "warning-only",
@@ -2122,6 +3317,70 @@
       ],
       "timezone": "UTC",
       "title": "Node.js 24 reaches end of life",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-24",
+        "next_check": "2026-12-24"
+      }
+    },
+    {
+      "applies_to": "Dockerfile stages and GitLab CI jobs on the node Docker official image whose tag names Node.js 24 (table docker-base-images)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End-of-life on 2028-04-30 in the Node.js release schedule."
+      },
+      "detect": {
+        "affected": {
+          "fact": "container.runtime",
+          "in": [
+            "node-24"
+          ]
+        },
+        "requires": []
+      },
+      "effective": "2028-04-30",
+      "extension": null,
+      "fix": [
+        {
+          "context": "docker",
+          "text": "Move the image to node:26 or a later LTS line, and rebuild."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-24"
+        }
+      ],
+      "id": "runtime/nodejs-24-image-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "24.x | Maintenance LTS | Krypton | 2025-05-06 | 2025-10-28 | 2026-10-20 | 2028-04-30",
+          "retrieved": "2026-11-24",
+          "url": "https://github.com/nodejs/Release/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "24 (LTS) 2025-05-06 true 2025-10-28 true 2026-10-20 false 2028-04-30",
+          "retrieved": "2026-11-24",
+          "url": "https://endoflife.date/api/v1/products/nodejs"
+        }
+      ],
+      "status": "announced",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "nodejs"
+      ],
+      "timezone": "UTC",
+      "title": "Node.js 24 image reaches end of life",
       "verification": {
         "by": "eol-generate",
         "last_verified": "2026-11-24",
@@ -2190,6 +3449,70 @@
       }
     },
     {
+      "applies_to": "Dockerfile stages and GitLab CI jobs on the node Docker official image whose tag names Node.js 25 (table docker-base-images)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End-of-life since 2026-06-01 in the Node.js release schedule."
+      },
+      "detect": {
+        "affected": {
+          "fact": "container.runtime",
+          "in": [
+            "node-25"
+          ]
+        },
+        "requires": []
+      },
+      "effective": "2026-06-01",
+      "extension": null,
+      "fix": [
+        {
+          "context": "docker",
+          "text": "Move the image to node:26 or a later LTS line, and rebuild."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-24"
+        }
+      ],
+      "id": "runtime/nodejs-25-image-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "25.x | End-of-Life | 2025-10-15 | - | 2026-04-01 | 2026-06-01",
+          "retrieved": "2026-11-24",
+          "url": "https://github.com/nodejs/Release/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "25 2025-10-15 false true 2026-04-01 true 2026-06-01",
+          "retrieved": "2026-11-24",
+          "url": "https://endoflife.date/api/v1/products/nodejs"
+        }
+      ],
+      "status": "in-effect",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "nodejs"
+      ],
+      "timezone": "UTC",
+      "title": "Node.js 25 image reached end of life",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-24",
+        "next_check": "2026-12-01"
+      }
+    },
+    {
       "applies_to": "Projects whose Node.js version (engines, .nvmrc, .node-version, setup-node or eas.json) is 26.x",
       "consequence": {
         "mode": "warning-only",
@@ -2248,6 +3571,504 @@
         "by": "eol-generate",
         "last_verified": "2026-11-24",
         "next_check": "2026-12-24"
+      }
+    },
+    {
+      "applies_to": "Dockerfile stages and GitLab CI jobs on the node Docker official image whose tag names Node.js 26 (table docker-base-images)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End-of-life on 2029-04-30 in the Node.js release schedule."
+      },
+      "detect": {
+        "affected": {
+          "fact": "container.runtime",
+          "in": [
+            "node-26"
+          ]
+        },
+        "requires": []
+      },
+      "effective": "2029-04-30",
+      "extension": null,
+      "fix": [
+        {
+          "context": "docker",
+          "text": "Move the image to a newer Node.js LTS line once one is released, and rebuild."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-24"
+        }
+      ],
+      "id": "runtime/nodejs-26-image-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "26.x | Active LTS | Lithium | 2026-05-05 | 2026-10-28 | 2027-10-20 | 2029-04-30",
+          "retrieved": "2026-11-24",
+          "url": "https://github.com/nodejs/Release/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "26 (LTS) 2026-05-05 true 2026-10-28 false 2027-10-27 false 2029-04-30",
+          "retrieved": "2026-11-24",
+          "url": "https://endoflife.date/api/v1/products/nodejs"
+        }
+      ],
+      "status": "announced",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "nodejs"
+      ],
+      "timezone": "UTC",
+      "title": "Node.js 26 image reaches end of life",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-24",
+        "next_check": "2026-12-24"
+      }
+    },
+    {
+      "applies_to": "Projects whose Python version (.python-version, requires-python or Poetry python in pyproject.toml, actions/setup-python, or a python Docker image) is 3.10",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End of life since 2026-10-01 on the Python versions page: no more security fixes."
+      },
+      "detect": {
+        "affected": {
+          "fact": "python.version",
+          "semverSatisfies": "3.10.x"
+        },
+        "requires": []
+      },
+      "effective": "2026-10-01",
+      "extension": null,
+      "fix": [
+        {
+          "context": "python",
+          "text": "Move to Python 3.15 or a later release."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/python-3.10-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "3.10 | PEP 619 | end-of-life | 2021-10-04 | 2026-10-01",
+          "retrieved": "2026-11-28",
+          "url": "https://devguide.python.org/versions/"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "3.10 2021-10-04 false true 2023-04-05 true 2026-10-01",
+          "retrieved": "2026-11-28",
+          "url": "https://endoflife.date/api/v1/products/python"
+        }
+      ],
+      "status": "in-effect",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "python"
+      ],
+      "timezone": "UTC",
+      "title": "Python 3.10 reached end of life",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-05"
+      }
+    },
+    {
+      "applies_to": "Projects whose Python version (.python-version, requires-python or Poetry python in pyproject.toml, actions/setup-python, or a python Docker image) is 3.11",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End of life scheduled for October 2027 on the Python versions page: no more security fixes after it."
+      },
+      "detect": {
+        "affected": {
+          "fact": "python.version",
+          "semverSatisfies": "3.11.x"
+        },
+        "requires": []
+      },
+      "effective": "2027-10-31",
+      "extension": null,
+      "fix": [
+        {
+          "context": "python",
+          "text": "Move to Python 3.15 or a later release."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/python-3.11-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "month",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "3.11 | PEP 664 | security | 2022-10-24 | 2027-10",
+          "retrieved": "2026-11-28",
+          "url": "https://devguide.python.org/versions/"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "3.11 2022-10-24 false true 2024-04-01 false 2027-10-31",
+          "retrieved": "2026-11-28",
+          "url": "https://endoflife.date/api/v1/products/python"
+        }
+      ],
+      "status": "announced",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "python"
+      ],
+      "timezone": "UTC",
+      "title": "Python 3.11 reaches end of life",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-28"
+      }
+    },
+    {
+      "applies_to": "Projects whose Python version (.python-version, requires-python or Poetry python in pyproject.toml, actions/setup-python, or a python Docker image) is 3.12",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End of life scheduled for October 2028 on the Python versions page: no more security fixes after it."
+      },
+      "detect": {
+        "affected": {
+          "fact": "python.version",
+          "semverSatisfies": "3.12.x"
+        },
+        "requires": []
+      },
+      "effective": "2028-10-31",
+      "extension": null,
+      "fix": [
+        {
+          "context": "python",
+          "text": "Move to Python 3.15 or a later release."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/python-3.12-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "month",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "3.12 | PEP 693 | security | 2023-10-02 | 2028-10",
+          "retrieved": "2026-11-28",
+          "url": "https://devguide.python.org/versions/"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "3.12 2023-10-02 false true 2025-04-02 false 2028-10-31",
+          "retrieved": "2026-11-28",
+          "url": "https://endoflife.date/api/v1/products/python"
+        }
+      ],
+      "status": "announced",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "python"
+      ],
+      "timezone": "UTC",
+      "title": "Python 3.12 reaches end of life",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-28"
+      }
+    },
+    {
+      "applies_to": "Projects whose Python version (.python-version, requires-python or Poetry python in pyproject.toml, actions/setup-python, or a python Docker image) is 3.13",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End of life scheduled for October 2029 on the Python versions page: no more security fixes after it."
+      },
+      "detect": {
+        "affected": {
+          "fact": "python.version",
+          "semverSatisfies": "3.13.x"
+        },
+        "requires": []
+      },
+      "effective": "2029-10-31",
+      "extension": null,
+      "fix": [
+        {
+          "context": "python",
+          "text": "Move to Python 3.15 or a later release."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/python-3.13-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "month",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "3.13 | PEP 719 | security | 2024-10-07 | 2029-10",
+          "retrieved": "2026-11-28",
+          "url": "https://devguide.python.org/versions/"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "3.13 2024-10-07 false true 2026-10-01 false 2029-10-31",
+          "retrieved": "2026-11-28",
+          "url": "https://endoflife.date/api/v1/products/python"
+        }
+      ],
+      "status": "announced",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "python"
+      ],
+      "timezone": "UTC",
+      "title": "Python 3.13 reaches end of life",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-28"
+      }
+    },
+    {
+      "applies_to": "Projects whose Python version (.python-version, requires-python or Poetry python in pyproject.toml, actions/setup-python, or a python Docker image) is 3.14",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End of life scheduled for October 2030 on the Python versions page: no more security fixes after it."
+      },
+      "detect": {
+        "affected": {
+          "fact": "python.version",
+          "semverSatisfies": "3.14.x"
+        },
+        "requires": []
+      },
+      "effective": "2030-10-31",
+      "extension": null,
+      "fix": [
+        {
+          "context": "python",
+          "text": "Move to Python 3.15 or a later release."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/python-3.14-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "month",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "3.14 | PEP 745 | bugfix | 2025-10-07 | 2030-10",
+          "retrieved": "2026-11-28",
+          "url": "https://devguide.python.org/versions/"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "3.14 2025-10-07 false false 2027-10-01 false 2030-10-31",
+          "retrieved": "2026-11-28",
+          "url": "https://endoflife.date/api/v1/products/python"
+        }
+      ],
+      "status": "announced",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "python"
+      ],
+      "timezone": "UTC",
+      "title": "Python 3.14 reaches end of life",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-28"
+      }
+    },
+    {
+      "applies_to": "Projects whose Python version (.python-version, requires-python or Poetry python in pyproject.toml, actions/setup-python, or a python Docker image) is 3.15",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End of life scheduled for October 2031 on the Python versions page: no more security fixes after it."
+      },
+      "detect": {
+        "affected": {
+          "fact": "python.version",
+          "semverSatisfies": "3.15.x"
+        },
+        "requires": []
+      },
+      "effective": "2031-10-31",
+      "extension": null,
+      "fix": [
+        {
+          "context": "python",
+          "text": "Move to a newer Python release once one is out."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/python-3.15-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "month",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "3.15 | PEP 790 | bugfix | 2026-10-09 | 2031-10",
+          "retrieved": "2026-11-28",
+          "url": "https://devguide.python.org/versions/"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "3.15 2026-10-09 false false 2028-10-09 false 2031-10-31",
+          "retrieved": "2026-11-28",
+          "url": "https://endoflife.date/api/v1/products/python"
+        }
+      ],
+      "status": "announced",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "python"
+      ],
+      "timezone": "UTC",
+      "title": "Python 3.15 reaches end of life",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-28"
+      }
+    },
+    {
+      "applies_to": "Projects whose Python version (.python-version, requires-python or Poetry python in pyproject.toml, actions/setup-python, or a python Docker image) is 3.9",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End of life since 2025-10-31 on the Python versions page: no more security fixes."
+      },
+      "detect": {
+        "affected": {
+          "fact": "python.version",
+          "semverSatisfies": "3.9.x"
+        },
+        "requires": []
+      },
+      "effective": "2025-10-31",
+      "extension": null,
+      "fix": [
+        {
+          "context": "python",
+          "text": "Move to Python 3.15 or a later release."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/python-3.9-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "3.9 | PEP 596 | end-of-life | 2020-10-05 | 2025-10-31",
+          "retrieved": "2026-11-28",
+          "url": "https://devguide.python.org/versions/"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "3.9 2020-10-05 false true 2022-05-17 true 2025-10-31",
+          "retrieved": "2026-11-28",
+          "url": "https://endoflife.date/api/v1/products/python"
+        }
+      ],
+      "status": "in-effect",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "python"
+      ],
+      "timezone": "UTC",
+      "title": "Python 3.9 reached end of life",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-05"
       }
     },
     {
@@ -2834,9 +4655,326 @@
         "last_verified": "2026-11-24",
         "next_check": "2026-12-01"
       }
+    },
+    {
+      "applies_to": "Projects whose Ruby version (.ruby-version, the Gemfile ruby line, ruby/setup-ruby, or a ruby Docker image) is 3.1",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End of life since 2025-03-26 on the Ruby branches page: no more security fixes."
+      },
+      "detect": {
+        "affected": {
+          "fact": "ruby.version",
+          "semverSatisfies": "3.1.x"
+        },
+        "requires": []
+      },
+      "effective": "2025-03-26",
+      "extension": null,
+      "fix": [
+        {
+          "context": "ruby",
+          "text": "Move to Ruby 4.0 or a later release."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/ruby-3.1-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Ruby 3.1 | status: eol | release date: 2021-12-25 | normal maintenance until: 2024-04-01 | EOL: 2025-03-26",
+          "retrieved": "2026-11-28",
+          "url": "https://www.ruby-lang.org/en/downloads/branches/"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "3.1 2021-12-25 false true 2025-03-26",
+          "retrieved": "2026-11-28",
+          "url": "https://endoflife.date/api/v1/products/ruby"
+        }
+      ],
+      "status": "in-effect",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "ruby"
+      ],
+      "timezone": "UTC",
+      "title": "Ruby 3.1 reached end of life",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-05"
+      }
+    },
+    {
+      "applies_to": "Projects whose Ruby version (.ruby-version, the Gemfile ruby line, ruby/setup-ruby, or a ruby Docker image) is 3.2",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End of life since 2026-04-01 on the Ruby branches page: no more security fixes."
+      },
+      "detect": {
+        "affected": {
+          "fact": "ruby.version",
+          "semverSatisfies": "3.2.x"
+        },
+        "requires": []
+      },
+      "effective": "2026-04-01",
+      "extension": null,
+      "fix": [
+        {
+          "context": "ruby",
+          "text": "Move to Ruby 4.0 or a later release."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/ruby-3.2-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Ruby 3.2 | status: eol | release date: 2022-12-25 | normal maintenance until: 2025-04-01 | EOL: 2026-04-01",
+          "retrieved": "2026-11-28",
+          "url": "https://www.ruby-lang.org/en/downloads/branches/"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "3.2 2022-12-25 false true 2026-03-31",
+          "retrieved": "2026-11-28",
+          "url": "https://endoflife.date/api/v1/products/ruby"
+        }
+      ],
+      "status": "in-effect",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "ruby"
+      ],
+      "timezone": "UTC",
+      "title": "Ruby 3.2 reached end of life",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-05"
+      }
+    },
+    {
+      "applies_to": "Projects whose Ruby version (.ruby-version, the Gemfile ruby line, ruby/setup-ruby, or a ruby Docker image) is 3.3",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "End of life on 2027-03-31 (expected) on the Ruby branches page: no more security fixes after it."
+      },
+      "detect": {
+        "affected": {
+          "fact": "ruby.version",
+          "semverSatisfies": "3.3.x"
+        },
+        "requires": []
+      },
+      "effective": "2027-03-31",
+      "extension": null,
+      "fix": [
+        {
+          "context": "ruby",
+          "text": "Move to Ruby 4.0 or a later release."
+        }
+      ],
+      "history": [
+        {
+          "change": "generated from endoflife.date",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/ruby-3.3-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "day",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Ruby 3.3 | status: legacy maintenance | release date: 2023-12-25 | normal maintenance until: 2026-04-01 | EOL: 2027-03-31 (expected)",
+          "retrieved": "2026-11-28",
+          "url": "https://www.ruby-lang.org/en/downloads/branches/"
+        },
+        {
+          "archive": null,
+          "kind": "secondary",
+          "quote": "3.3 2023-12-25 false false 2027-03-31",
+          "retrieved": "2026-11-28",
+          "url": "https://endoflife.date/api/v1/products/ruby"
+        }
+      ],
+      "status": "announced",
+      "supersedes": null,
+      "tags": [
+        "runtime",
+        "ruby"
+      ],
+      "timezone": "UTC",
+      "title": "Ruby 3.3 reaches end of life",
+      "verification": {
+        "by": "eol-generate",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-28"
+      }
+    },
+    {
+      "applies_to": "Dockerfile stages and GitLab CI jobs on a Docker official image whose tag names Ubuntu 20.04 (focal) or 18.04 (bionic) (ubuntu:20.04, eclipse-temurin:17-jdk-focal; tables docker-base-images and container-os-releases)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "Standard security maintenance of Ubuntu 20.04 LTS ended in May 2025, and of 18.04 in May 2023: the image gets no more updates without Ubuntu Pro."
+      },
+      "detect": {
+        "affected": {
+          "fact": "container.os",
+          "in": [
+            "ubuntu-20.04",
+            "ubuntu-18.04"
+          ]
+        },
+        "requires": []
+      },
+      "effective": "2025-05-31",
+      "extension": null,
+      "fix": [
+        {
+          "context": "docker",
+          "text": "Move the image to a tag on Ubuntu 24.04 (noble), and rebuild."
+        }
+      ],
+      "fix_effort": "a tag change per image, plus packages that changed between releases",
+      "history": [
+        {
+          "change": "created",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/ubuntu-20.04-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "month",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Released: Apr 2020 May 2025",
+          "retrieved": "2026-11-28",
+          "url": "https://ubuntu.com/about/release-cycle"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Released: Apr 2018 May 2023",
+          "retrieved": "2026-11-28",
+          "url": "https://ubuntu.com/about/release-cycle"
+        }
+      ],
+      "status": "in-effect",
+      "supersedes": null,
+      "tags": [
+        "docker",
+        "ubuntu"
+      ],
+      "timezone": "UTC",
+      "title": "Ubuntu 20.04 LTS and older end standard support",
+      "verification": {
+        "by": "guptaaman678",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-05"
+      }
+    },
+    {
+      "applies_to": "Dockerfile stages and GitLab CI jobs on a Docker official image whose tag names Ubuntu 22.04 (ubuntu:22.04, ubuntu:jammy, eclipse-temurin:21-jdk-jammy; tables docker-base-images and container-os-releases)",
+      "area": "ci-runtimes",
+      "consequence": {
+        "mode": "warning-only",
+        "text": "Standard security maintenance of Ubuntu 22.04 LTS ends in May 2027 (no day published): after it, the image gets no more updates without Ubuntu Pro."
+      },
+      "detect": {
+        "affected": {
+          "fact": "container.os",
+          "in": [
+            "ubuntu-22.04"
+          ]
+        },
+        "requires": []
+      },
+      "effective": "2027-05-31",
+      "extension": null,
+      "fix": [
+        {
+          "context": "docker",
+          "text": "Before May 2027, move the image to a tag on Ubuntu 24.04 (noble), and rebuild."
+        }
+      ],
+      "fix_effort": "a tag change per image, plus packages that changed between releases",
+      "history": [
+        {
+          "change": "created",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "runtime/ubuntu-22.04-eol",
+      "kind": "eol",
+      "platform": "runtime",
+      "precision": "month",
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Released: Apr 2022 May 2027",
+          "retrieved": "2026-11-28",
+          "url": "https://ubuntu.com/about/release-cycle"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Ubuntu 22.04.5 LTS (Jammy Jellyfish)",
+          "retrieved": "2026-11-28",
+          "url": "https://releases.ubuntu.com/jammy/"
+        }
+      ],
+      "status": "announced",
+      "supersedes": null,
+      "tags": [
+        "docker",
+        "ubuntu"
+      ],
+      "timezone": "UTC",
+      "title": "Ubuntu 22.04 LTS ends standard support",
+      "verification": {
+        "by": "guptaaman678",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-28"
+      }
     }
   ],
-  "generated": "2026-11-24",
+  "generated": "2026-11-28",
   "schemaVersion": 1,
   "tables": {
     "action-runtimes": {
@@ -5198,6 +7336,318 @@
         "next_check": "2026-12-08"
       }
     },
+    "container-os-releases": {
+      "area": "ci-runtimes",
+      "description": "Each Debian or Ubuntu release code name an image tag may carry, with the release it names.",
+      "history": [
+        {
+          "change": "created",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "container-os-releases",
+      "key": "codename",
+      "rows": [
+        {
+          "codename": "stretch",
+          "confidence": "certain",
+          "os": "debian-9",
+          "source": "https://www.debian.org/releases/stretch/"
+        },
+        {
+          "codename": "buster",
+          "confidence": "certain",
+          "os": "debian-10",
+          "source": "https://www.debian.org/releases/buster/"
+        },
+        {
+          "codename": "bullseye",
+          "confidence": "certain",
+          "os": "debian-11",
+          "source": "https://www.debian.org/releases/bullseye/"
+        },
+        {
+          "codename": "bookworm",
+          "confidence": "certain",
+          "os": "debian-12",
+          "source": "https://www.debian.org/releases/bookworm/"
+        },
+        {
+          "codename": "trixie",
+          "confidence": "certain",
+          "os": "debian-13",
+          "source": "https://www.debian.org/releases/trixie/"
+        },
+        {
+          "codename": "bionic",
+          "confidence": "certain",
+          "os": "ubuntu-18.04",
+          "source": "https://releases.ubuntu.com/bionic/"
+        },
+        {
+          "codename": "focal",
+          "confidence": "certain",
+          "os": "ubuntu-20.04",
+          "source": "https://releases.ubuntu.com/focal/"
+        },
+        {
+          "codename": "jammy",
+          "confidence": "certain",
+          "os": "ubuntu-22.04",
+          "source": "https://releases.ubuntu.com/jammy/"
+        },
+        {
+          "codename": "noble",
+          "confidence": "certain",
+          "os": "ubuntu-24.04",
+          "source": "https://releases.ubuntu.com/noble/"
+        }
+      ],
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Debian 9 has been superseded by Debian 10 (buster).",
+          "retrieved": "2026-11-28",
+          "url": "https://www.debian.org/releases/stretch/"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Debian 10 has been superseded by Debian 11 (bullseye).",
+          "retrieved": "2026-11-28",
+          "url": "https://www.debian.org/releases/buster/"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Debian 11 has been superseded by Debian 12 (bookworm).",
+          "retrieved": "2026-11-28",
+          "url": "https://www.debian.org/releases/bullseye/"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Debian 12 has been superseded by Debian 13 (trixie).",
+          "retrieved": "2026-11-28",
+          "url": "https://www.debian.org/releases/bookworm/"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "The Debian 13 life cycle encompasses five years",
+          "retrieved": "2026-11-28",
+          "url": "https://www.debian.org/releases/trixie/"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Ubuntu 18.04.6 LTS (Bionic Beaver)",
+          "retrieved": "2026-11-28",
+          "url": "https://releases.ubuntu.com/bionic/"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Ubuntu 20.04.6 LTS (Focal Fossa)",
+          "retrieved": "2026-11-28",
+          "url": "https://releases.ubuntu.com/focal/"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Ubuntu 22.04.5 LTS (Jammy Jellyfish)",
+          "retrieved": "2026-11-28",
+          "url": "https://releases.ubuntu.com/jammy/"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Ubuntu 24.04 (Noble Numbat)",
+          "retrieved": "2026-11-28",
+          "url": "https://releases.ubuntu.com/noble/"
+        }
+      ],
+      "title": "Debian and Ubuntu release code names in image tags",
+      "verification": {
+        "by": "guptaaman678",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-28"
+      }
+    },
+    "docker-base-images": {
+      "area": "ci-runtimes",
+      "description": "Each Docker official image warnahead maps, with what the first part of its tag names (a runtime version or an OS release) and the image's status (maintained or deprecated).",
+      "history": [
+        {
+          "change": "created",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "docker-base-images",
+      "key": "image",
+      "rows": [
+        {
+          "confidence": "certain",
+          "image": "python",
+          "kind": "runtime",
+          "runtime": "python",
+          "source": "https://raw.githubusercontent.com/docker-library/docs/master/python/README.md",
+          "status": "maintained",
+          "version": "minor"
+        },
+        {
+          "confidence": "certain",
+          "image": "node",
+          "kind": "runtime",
+          "runtime": "node",
+          "source": "https://raw.githubusercontent.com/docker-library/docs/master/node/README.md",
+          "status": "maintained",
+          "version": "major"
+        },
+        {
+          "confidence": "certain",
+          "image": "ruby",
+          "kind": "runtime",
+          "runtime": "ruby",
+          "source": "https://raw.githubusercontent.com/docker-library/docs/master/ruby/README.md",
+          "status": "maintained",
+          "version": "minor"
+        },
+        {
+          "confidence": "certain",
+          "image": "golang",
+          "kind": "runtime",
+          "runtime": "golang",
+          "source": "https://raw.githubusercontent.com/docker-library/docs/master/golang/README.md",
+          "status": "maintained",
+          "version": "minor"
+        },
+        {
+          "confidence": "certain",
+          "image": "eclipse-temurin",
+          "kind": "runtime",
+          "runtime": "eclipse-temurin",
+          "source": "https://raw.githubusercontent.com/docker-library/docs/master/eclipse-temurin/README.md",
+          "status": "maintained",
+          "version": "major"
+        },
+        {
+          "confidence": "certain",
+          "image": "openjdk",
+          "kind": "runtime",
+          "runtime": "openjdk",
+          "source": "https://raw.githubusercontent.com/docker-library/docs/master/openjdk/README.md",
+          "status": "deprecated",
+          "version": "major"
+        },
+        {
+          "confidence": "certain",
+          "image": "debian",
+          "kind": "os",
+          "os": "debian",
+          "source": "https://raw.githubusercontent.com/docker-library/docs/master/debian/README.md",
+          "status": "maintained",
+          "version": "major"
+        },
+        {
+          "confidence": "certain",
+          "image": "ubuntu",
+          "kind": "os",
+          "os": "ubuntu",
+          "source": "https://raw.githubusercontent.com/docker-library/docs/master/ubuntu/README.md",
+          "status": "maintained",
+          "version": "minor"
+        },
+        {
+          "confidence": "certain",
+          "image": "alpine",
+          "kind": "os",
+          "os": "alpine",
+          "source": "https://raw.githubusercontent.com/docker-library/docs/master/alpine/README.md",
+          "status": "maintained",
+          "version": "minor"
+        }
+      ],
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "old versions can continue to be available for use, but are not maintained by upstream or the maintainer of the official image.",
+          "retrieved": "2026-11-28",
+          "url": "https://raw.githubusercontent.com/docker-library/official-images/master/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "These are the suite code names for releases of Debian and indicate which release the image is based on.",
+          "retrieved": "2026-11-28",
+          "url": "https://raw.githubusercontent.com/docker-library/docs/master/python/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "These are the suite code names for releases of Debian and indicate which release the image is based on.",
+          "retrieved": "2026-11-28",
+          "url": "https://raw.githubusercontent.com/docker-library/docs/master/node/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "These are the suite code names for releases of Debian and indicate which release the image is based on.",
+          "retrieved": "2026-11-28",
+          "url": "https://raw.githubusercontent.com/docker-library/docs/master/ruby/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "These are the suite code names for releases of Debian and indicate which release the image is based on.",
+          "retrieved": "2026-11-28",
+          "url": "https://raw.githubusercontent.com/docker-library/docs/master/golang/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "These are the suite code names for releases of Ubuntu and indicate which release the image is based on.",
+          "retrieved": "2026-11-28",
+          "url": "https://raw.githubusercontent.com/docker-library/docs/master/eclipse-temurin/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "This image is officially deprecated and all users are recommended to find and use suitable replacements ASAP.",
+          "retrieved": "2026-11-28",
+          "url": "https://raw.githubusercontent.com/docker-library/docs/master/openjdk/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Debian is an operating system which is composed primarily of free and open-source software",
+          "retrieved": "2026-11-28",
+          "url": "https://raw.githubusercontent.com/docker-library/docs/master/debian/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Ubuntu is a Debian-based Linux operating system",
+          "retrieved": "2026-11-28",
+          "url": "https://raw.githubusercontent.com/docker-library/docs/master/ubuntu/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "Alpine Linux is a Linux distribution built around musl libc and BusyBox.",
+          "retrieved": "2026-11-28",
+          "url": "https://raw.githubusercontent.com/docker-library/docs/master/alpine/README.md"
+        }
+      ],
+      "title": "Docker official images and the runtime or OS release their tags name",
+      "verification": {
+        "by": "guptaaman678",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-28"
+      }
+    },
     "eas-android-images": {
       "area": "deeper-mobile",
       "description": "Every Android server image on the EAS Build infrastructure page, with the aliases the page lists (latest, sdk-<N>), its NDK and whether the page marks it as deprecated (without a date). An eas.json image that is not here resolves to unknown.",
@@ -6166,6 +8616,367 @@
         "by": "guptaaman678",
         "last_verified": "2026-11-24",
         "next_check": "2026-12-01"
+      }
+    },
+    "gha-runner-labels": {
+      "area": "ci-runtimes",
+      "description": "Each runner label in the runner-images README, with the image it runs on (the README name of its readme), the architecture and the badge (ga, preview or deprecated). A label not here resolves to unknown.",
+      "history": [
+        {
+          "change": "created",
+          "date": "2026-11-28"
+        }
+      ],
+      "id": "gha-runner-labels",
+      "key": "label",
+      "rows": [
+        {
+          "arch": "arm64",
+          "confidence": "certain",
+          "image": "macOS-15-arm64",
+          "label": "macos-15",
+          "name": "macOS 15 Arm64",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "x64",
+          "confidence": "certain",
+          "image": "macOS-15",
+          "label": "macos-15-intel",
+          "name": "macOS 15",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "x64",
+          "confidence": "certain",
+          "image": "macOS-15",
+          "label": "macos-15-large",
+          "name": "macOS 15",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "arm64",
+          "confidence": "certain",
+          "image": "macOS-15-arm64",
+          "label": "macos-15-xlarge",
+          "name": "macOS 15 Arm64",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "arm64",
+          "confidence": "certain",
+          "image": "macOS-26-arm64",
+          "label": "macos-26",
+          "name": "macOS 26 Arm64",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "x64",
+          "confidence": "certain",
+          "image": "macOS-26",
+          "label": "macos-26-intel",
+          "name": "macOS 26",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "x64",
+          "confidence": "certain",
+          "image": "macOS-26",
+          "label": "macos-26-large",
+          "name": "macOS 26",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "arm64",
+          "confidence": "certain",
+          "image": "macOS-26-arm64",
+          "label": "macos-26-xlarge",
+          "name": "macOS 26 Arm64",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "arm64",
+          "confidence": "certain",
+          "image": "macOS-26-arm64",
+          "label": "macos-latest",
+          "name": "macOS 26 Arm64",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "x64",
+          "confidence": "certain",
+          "image": "macOS-26",
+          "label": "macos-latest-large",
+          "name": "macOS 26",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "x64",
+          "confidence": "certain",
+          "image": "ubuntu-22.04",
+          "label": "ubuntu-22.04",
+          "name": "Ubuntu 22.04",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "arm64",
+          "confidence": "certain",
+          "image": "ubuntu-22.04-arm64",
+          "label": "ubuntu-22.04-arm",
+          "name": "Ubuntu 22.04 Arm64",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "x64",
+          "confidence": "certain",
+          "image": "ubuntu-24.04",
+          "label": "ubuntu-24.04",
+          "name": "Ubuntu 24.04",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "arm64",
+          "confidence": "certain",
+          "image": "ubuntu-24.04-arm64",
+          "label": "ubuntu-24.04-arm",
+          "name": "Ubuntu 24.04 Arm64",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "x64",
+          "confidence": "certain",
+          "image": "ubuntu-26.04",
+          "label": "ubuntu-26.04",
+          "name": "Ubuntu 26.04",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "arm64",
+          "confidence": "certain",
+          "image": "ubuntu-26.04-arm64",
+          "label": "ubuntu-26.04-arm",
+          "name": "Ubuntu 26.04 Arm64",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "x64",
+          "confidence": "certain",
+          "image": "ubuntu-26.04",
+          "label": "ubuntu-latest",
+          "name": "Ubuntu 26.04",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "x64",
+          "confidence": "certain",
+          "image": "ubuntu-slim",
+          "label": "ubuntu-slim",
+          "name": "Ubuntu Slim",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "arm64",
+          "confidence": "certain",
+          "image": "windows-11-vs2026-arm64",
+          "label": "windows-11-arm",
+          "name": "Windows 11 Arm64 with Visual Studio 2026",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "arm64",
+          "confidence": "certain",
+          "image": "windows-11-vs2026-arm64",
+          "label": "windows-11-vs2026-arm",
+          "name": "Windows 11 Arm64 with Visual Studio 2026",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "x64",
+          "confidence": "certain",
+          "image": "windows-2022",
+          "label": "windows-2022",
+          "name": "Windows Server 2022",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "x64",
+          "confidence": "certain",
+          "image": "windows-2025-vs2026",
+          "label": "windows-2025",
+          "name": "Windows Server 2025",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "x64",
+          "confidence": "certain",
+          "image": "windows-2025-vs2026",
+          "label": "windows-2025-vs2026",
+          "name": "Windows Server 2025",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "x64",
+          "confidence": "certain",
+          "image": "windows-2025-vs2026",
+          "label": "windows-latest",
+          "name": "Windows Server 2025",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "arm64",
+          "confidence": "certain",
+          "image": "xcode-27",
+          "label": "xcode-27",
+          "name": "Xcode 27",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        },
+        {
+          "arch": "arm64",
+          "confidence": "certain",
+          "image": "xcode-27",
+          "label": "xcode-27-xlarge",
+          "name": "Xcode 27",
+          "source": "https://github.com/actions/runner-images/blob/main/README.md",
+          "status": "ga"
+        }
+      ],
+      "sources": [
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "ubuntu-latest or ubuntu-26.04",
+          "retrieved": "2026-11-28",
+          "url": "https://github.com/actions/runner-images/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "ubuntu-26.04-arm",
+          "retrieved": "2026-11-28",
+          "url": "https://github.com/actions/runner-images/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "ubuntu-24.04",
+          "retrieved": "2026-11-28",
+          "url": "https://github.com/actions/runner-images/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "ubuntu-24.04-arm",
+          "retrieved": "2026-11-28",
+          "url": "https://github.com/actions/runner-images/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "ubuntu-22.04",
+          "retrieved": "2026-11-28",
+          "url": "https://github.com/actions/runner-images/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "ubuntu-22.04-arm",
+          "retrieved": "2026-11-28",
+          "url": "https://github.com/actions/runner-images/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "ubuntu-slim",
+          "retrieved": "2026-11-28",
+          "url": "https://github.com/actions/runner-images/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "xcode-27 or xcode-27-xlarge",
+          "retrieved": "2026-11-28",
+          "url": "https://github.com/actions/runner-images/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "macos-latest-large, macos-26-intel, macos-26-large",
+          "retrieved": "2026-11-28",
+          "url": "https://github.com/actions/runner-images/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "macos-latest, macos-26 or macos-26-xlarge",
+          "retrieved": "2026-11-28",
+          "url": "https://github.com/actions/runner-images/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "macos-15-large, or macos-15-intel",
+          "retrieved": "2026-11-28",
+          "url": "https://github.com/actions/runner-images/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "macos-15, or macos-15-xlarge",
+          "retrieved": "2026-11-28",
+          "url": "https://github.com/actions/runner-images/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "windows-latest, windows-2025, or windows-2025-vs2026",
+          "retrieved": "2026-11-28",
+          "url": "https://github.com/actions/runner-images/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "windows-2022",
+          "retrieved": "2026-11-28",
+          "url": "https://github.com/actions/runner-images/blob/main/README.md"
+        },
+        {
+          "archive": null,
+          "kind": "primary",
+          "quote": "windows-11-arm or windows-11-vs2026-arm",
+          "retrieved": "2026-11-28",
+          "url": "https://github.com/actions/runner-images/blob/main/README.md"
+        }
+      ],
+      "title": "GitHub-hosted runner labels and their images",
+      "verification": {
+        "by": "guptaaman678",
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-05"
       }
     },
     "gha-runner-xcode": {
