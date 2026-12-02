@@ -364,14 +364,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "GitHub Actions will fully retire all macOS 14 images on November 2, 2026.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/issues/13518"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "The macOS 14 runner image will be retired on November 2, 2026.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.blog/changelog/2026-10-01-github-actions-macos-14-runner-image-retirement"
         }
       ],
@@ -386,8 +386,8 @@
       "title": "macOS 14 runner images are retired",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -435,35 +435,35 @@
           "archive": null,
           "kind": "primary",
           "quote": "Android NDK 26 will be removed from all supported images.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/issues/13467"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "Image deployment will start on Monday January 12th, 2026 and will take about 3 days.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/issues/13467"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "Projects that depend on Android NDK 26 will stop working.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/issues/13467"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "26.3.11579264 27.3.13750724 (default) 28.2.13676358 29.0.14206865",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/ubuntu24/20260105.202/images/ubuntu/Ubuntu2404-Readme.md"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "Android Gradle Plugin 4.2.0+ can automatically install the required NDK and CMake the first time you build your project if their licenses have been accepted in advance.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://developer.android.com/studio/projects/install-ndk"
         }
       ],
@@ -479,8 +479,8 @@
       "title": "Android NDK 26 is removed from the GitHub runner images",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -528,35 +528,35 @@
           "archive": null,
           "kind": "primary",
           "quote": "Android NDK 28 is being removed from the runner images, and NDK 30 (LTS) is being added.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/issues/14745"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "From 2026-10-01 onward (at least two weeks after this announcement).",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/issues/14745"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "Only workflows that explicitly use NDK 28 (via ndkVersion or an NDK 28 path) are affected once it's removed.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/issues/14745"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "27.3.13750724 (default) 28.2.13676358 29.0.14206865",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/ubuntu24/20260927.320/images/ubuntu/Ubuntu2404-Readme.md"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "Android Gradle Plugin 4.2.0+ can automatically install the required NDK and CMake the first time you build your project if their licenses have been accepted in advance.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://developer.android.com/studio/projects/install-ndk"
         }
       ],
@@ -572,8 +572,8 @@
       "title": "Android NDK 28 is removed from the GitHub runner images",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -612,14 +612,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "This is the final notification that Node 20 is no longer available on GitHub Actions runners. Runners now use Node 24 for JavaScript actions.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.blog/changelog/2026-09-23-node-20-is-no-longer-available-in-github-actions"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "Keep accepting legacy action manifests, but execute all JavaScript actions using node24.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner/blob/main/src/Runner.Worker/Handlers/HandlerFactory.cs"
         }
       ],
@@ -633,8 +633,8 @@
       "title": "Actions declaring node20 now run on Node 24",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -676,14 +676,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "Deprecation: September 17th, 2026 Retirement: April 17th, 2027",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/issues/14254"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "Workflows using the ubuntu-22.04, ubuntu-22.04-arm image labels will be terminated with an error.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/issues/14254"
         }
       ],
@@ -697,8 +697,8 @@
       "title": "Ubuntu 22.04 runner images are retired on April 17, 2027",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-24"
+        "last_verified": "2026-12-02",
+        "next_check": "2027-01-01"
       }
     },
     {
@@ -739,14 +739,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "This change will be rolled out over a period of several weeks beginning October 19, 2026. We plan to complete the migration by November 19, 2026.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/issues/14748"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "The ubuntu-latest label is ready to become the default version for Ubuntu 26.04.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/issues/14748"
         }
       ],
@@ -760,8 +760,8 @@
       "title": "ubuntu-latest moves to Ubuntu 26.04",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -811,28 +811,28 @@
           "archive": null,
           "kind": "primary",
           "quote": "When you publish a new Android Automotive OS app, you must target Android 15 (API level 35) or higher.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "When are Android Automotive OS app submissions required to target this level? New apps App updates Android 15 (API level 35) or higher August 31, 2026 August 31, 2026",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "You will be able to request an extension to November 1, 2026 if you need more time to update your app.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "To be distributed to cars through Google Play, apps built for Android Automotive OS must include a",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://developer.android.com/training/cars/platforms/automotive-os"
         }
       ],
@@ -846,8 +846,8 @@
       "title": "New Android Automotive OS apps and updates must target API 35",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -895,21 +895,21 @@
           "archive": null,
           "kind": "primary",
           "quote": "By Aug 31, 2026, all new apps and updates to existing apps must use Billing Library version 8 or later.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://developer.android.com/google/play/billing/deprecation-faq"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "7 August 31, 2026 November 1, 2026",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://developer.android.com/google/play/billing/deprecation-faq"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "existing apps still work, but new apps and updates must use supported versions.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://developer.android.com/google/play/billing/deprecation-faq"
         }
       ],
@@ -925,8 +925,8 @@
       "title": "New apps and updates must use Play Billing Library 8 or later",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -974,14 +974,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "8 August 31, 2027 November 1, 2027",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://developer.android.com/google/play/billing/deprecation-faq"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "existing apps still work, but new apps and updates must use supported versions.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://developer.android.com/google/play/billing/deprecation-faq"
         }
       ],
@@ -997,8 +997,8 @@
       "title": "New apps and updates must use Play Billing Library 9 or later",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-24"
+        "last_verified": "2026-12-02",
+        "next_check": "2027-01-01"
       }
     },
     {
@@ -1045,21 +1045,21 @@
           "archive": null,
           "kind": "primary",
           "quote": "Existing apps must target Android 15 (API level 35) or higher to remain available to new users on devices running Android OS higher than your app's target API level.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "existing apps (across mobile and Android Auto) must target Android 15 (API level 35) or higher by August 31, 2026",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "targetSdk = flutter.targetSdkVersion",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/flutter/flutter/blob/3.50.1/packages/flutter_tools/templates/app/android-kotlin.tmpl/app/build.gradle.kts.tmpl"
         }
       ],
@@ -1073,8 +1073,8 @@
       "title": "Existing Flutter apps must target API 35 to stay available to new users",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -1125,21 +1125,21 @@
           "archive": null,
           "kind": "primary",
           "quote": "New apps and app updates must target Android 16 (API level 36) or higher to be submitted to Google Play",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "You will be able to request an extension to November 1, 2026 if you need more time to update your app.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "targetSdk = flutter.targetSdkVersion",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/flutter/flutter/blob/3.50.1/packages/flutter_tools/templates/app/android-kotlin.tmpl/app/build.gradle.kts.tmpl"
         }
       ],
@@ -1153,8 +1153,8 @@
       "title": "New Flutter apps and updates must target API 36",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -1202,14 +1202,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "August 2027 New and updated apps are required to target API level 37 (Android 17).",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "targetSdk = flutter.targetSdkVersion",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/flutter/flutter/blob/3.50.1/packages/flutter_tools/templates/app/android-kotlin.tmpl/app/build.gradle.kts.tmpl"
         }
       ],
@@ -1223,8 +1223,8 @@
       "title": "New Flutter apps and updates must target API 37",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-24"
+        "last_verified": "2026-12-02",
+        "next_check": "2027-01-01"
       }
     },
     {
@@ -1291,35 +1291,35 @@
           "archive": null,
           "kind": "primary",
           "quote": "Starting February 1, 2027, if your app updates don't support 16 KB memory page sizes, you won't be able to release these updates.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://developer.android.com/guide/practices/page-sizes"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "apps targeting Android 15 (API level 35) and higher must support 16 KB memory page sizes on 64-bit devices on Google Play",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://developer.android.com/guide/practices/page-sizes"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "NDK version r28 and higher compile 16 KB-aligned by default.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://developer.android.com/guide/practices/page-sizes"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "you need to upgrade to Android Gradle Plugin (AGP) version 8.5.1 or higher.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://developer.android.com/guide/practices/page-sizes"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "With the 0.77 release, React Native is ready to fully support 16 KB page size",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://reactnative.dev/blog/2025/01/21/version-0.77"
         }
       ],
@@ -1333,8 +1333,8 @@
       "title": "App updates must support 16 KB memory pages",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -1390,14 +1390,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "Existing apps must target Android 15 (API level 35) or higher to remain available to new users on devices running Android OS higher than your app's target API level.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "existing apps (across mobile and Android Auto) must target Android 15 (API level 35) or higher by August 31, 2026",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         }
       ],
@@ -1412,8 +1412,8 @@
       "title": "Existing apps must target API 35 to stay available to new users",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -1473,14 +1473,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "New apps and app updates must target Android 16 (API level 36) or higher to be submitted to Google Play",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "You will be able to request an extension to November 1, 2026 if you need more time to update your app.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         }
       ],
@@ -1495,8 +1495,8 @@
       "title": "New apps and updates must target API 36",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -1557,7 +1557,7 @@
           "archive": null,
           "kind": "primary",
           "quote": "August 2027 New and updated apps are required to target API level 37 (Android 17).",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards"
         }
       ],
@@ -1572,8 +1572,8 @@
       "title": "New apps and updates must target API 37",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-24"
+        "last_verified": "2026-12-02",
+        "next_check": "2027-01-01"
       }
     },
     {
@@ -1619,21 +1619,21 @@
           "archive": null,
           "kind": "primary",
           "quote": "When you publish a new TV app, you must target Android 14 (API level 34) or higher.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "Android 14 (API level 34) or higher August 31, 2025 August 31, 2025",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "If you set the required attribute value to true, Google Play will only make your app available on Android TV OS.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://developer.android.com/training/tv/get-started/create"
         }
       ],
@@ -1647,8 +1647,8 @@
       "title": "New Android TV apps and updates must target API 34",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -1698,28 +1698,28 @@
           "archive": null,
           "kind": "primary",
           "quote": "When you publish a new Wear app, you must target Android 15 (API level 35) or higher.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "Android 15(API level 35) or higher August 31, 2026 August 31, 2026",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "You will be able to request an extension to November 1, 2026 if you need more time to update your app.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "For the Play Store to recognize your app as a Wear OS app, you must declare a specific",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://developer.android.com/training/wearables/packaging"
         }
       ],
@@ -1733,8 +1733,8 @@
       "title": "New Wear OS apps and updates must target API 35",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -1784,28 +1784,28 @@
           "archive": null,
           "kind": "primary",
           "quote": "When you publish a new Android XR app, you must target Android 14 (API level 34) or higher.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "Android 14 (API level 34) or higher August 31, 2026 August 31, 2026",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "You will be able to request an extension to November 1, 2026 if you need more time to update your app.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "Apps that are built using the Jetpack XR SDK must include this feature in the app manifest.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://developer.android.com/develop/xr/jetpack-xr-sdk/build-immersive"
         }
       ],
@@ -1819,8 +1819,8 @@
       "title": "New Android XR apps and updates must target API 34",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -1847,7 +1847,7 @@
       "history": [
         {
           "change": "generated from endoflife.date",
-          "date": "2026-11-24"
+          "date": "2026-12-02"
         }
       ],
       "id": "runtime/nodejs-18-eol",
@@ -1859,14 +1859,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "18.x | End-of-Life | Hydrogen | 2022-04-19 | 2022-10-25 | 2023-10-18 | 2025-04-30",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/nodejs/Release/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "18 (LTS) 2022-04-19 true 2022-10-25 true 2023-10-18 true 2025-04-30",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://endoflife.date/api/v1/products/nodejs"
         }
       ],
@@ -1880,8 +1880,8 @@
       "title": "Node.js 18 reached end of life",
       "verification": {
         "by": "eol-generate",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -1908,7 +1908,7 @@
       "history": [
         {
           "change": "generated from endoflife.date",
-          "date": "2026-11-24"
+          "date": "2026-12-02"
         }
       ],
       "id": "runtime/nodejs-20-eol",
@@ -1920,14 +1920,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "20.x | End-of-Life | Iron | 2023-04-18 | 2023-10-24 | 2024-10-22 | 2026-04-30",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/nodejs/Release/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "20 (LTS) 2023-04-18 true 2023-10-24 true 2024-10-22 true 2026-04-30",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://endoflife.date/api/v1/products/nodejs"
         }
       ],
@@ -1941,8 +1941,8 @@
       "title": "Node.js 20 reached end of life",
       "verification": {
         "by": "eol-generate",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -1969,7 +1969,7 @@
       "history": [
         {
           "change": "generated from endoflife.date",
-          "date": "2026-11-24"
+          "date": "2026-12-02"
         }
       ],
       "id": "runtime/nodejs-22-eol",
@@ -1981,14 +1981,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "22.x | Maintenance LTS | Jod | 2024-04-24 | 2024-10-29 | 2025-10-21 | 2027-04-30",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/nodejs/Release/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "22 (LTS) 2024-04-24 true 2024-10-29 true 2025-10-21 false 2027-04-30",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://endoflife.date/api/v1/products/nodejs"
         }
       ],
@@ -2002,8 +2002,8 @@
       "title": "Node.js 22 reaches end of life",
       "verification": {
         "by": "eol-generate",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-24"
+        "last_verified": "2026-12-02",
+        "next_check": "2027-01-01"
       }
     },
     {
@@ -2030,7 +2030,7 @@
       "history": [
         {
           "change": "generated from endoflife.date",
-          "date": "2026-11-24"
+          "date": "2026-12-02"
         }
       ],
       "id": "runtime/nodejs-23-eol",
@@ -2042,14 +2042,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "23.x | End-of-Life | 2024-10-15 | - | 2025-04-01 | 2025-06-01",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/nodejs/Release/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "23 2024-10-16 false true 2025-04-01 true 2025-06-01",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://endoflife.date/api/v1/products/nodejs"
         }
       ],
@@ -2063,8 +2063,8 @@
       "title": "Node.js 23 reached end of life",
       "verification": {
         "by": "eol-generate",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -2091,7 +2091,7 @@
       "history": [
         {
           "change": "generated from endoflife.date",
-          "date": "2026-11-24"
+          "date": "2026-12-02"
         }
       ],
       "id": "runtime/nodejs-24-eol",
@@ -2103,14 +2103,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "24.x | Maintenance LTS | Krypton | 2025-05-06 | 2025-10-28 | 2026-10-20 | 2028-04-30",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/nodejs/Release/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "24 (LTS) 2025-05-06 true 2025-10-28 true 2026-10-20 false 2028-04-30",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://endoflife.date/api/v1/products/nodejs"
         }
       ],
@@ -2124,8 +2124,8 @@
       "title": "Node.js 24 reaches end of life",
       "verification": {
         "by": "eol-generate",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-24"
+        "last_verified": "2026-12-02",
+        "next_check": "2027-01-01"
       }
     },
     {
@@ -2152,7 +2152,7 @@
       "history": [
         {
           "change": "generated from endoflife.date",
-          "date": "2026-11-24"
+          "date": "2026-12-02"
         }
       ],
       "id": "runtime/nodejs-25-eol",
@@ -2164,14 +2164,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "25.x | End-of-Life | 2025-10-15 | - | 2026-04-01 | 2026-06-01",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/nodejs/Release/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "25 2025-10-15 false true 2026-04-01 true 2026-06-01",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://endoflife.date/api/v1/products/nodejs"
         }
       ],
@@ -2185,8 +2185,8 @@
       "title": "Node.js 25 reached end of life",
       "verification": {
         "by": "eol-generate",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -2213,7 +2213,7 @@
       "history": [
         {
           "change": "generated from endoflife.date",
-          "date": "2026-11-24"
+          "date": "2026-12-02"
         }
       ],
       "id": "runtime/nodejs-26-eol",
@@ -2225,14 +2225,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "26.x | Active LTS | Lithium | 2026-05-05 | 2026-10-28 | 2027-10-20 | 2029-04-30",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/nodejs/Release/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "26 (LTS) 2026-05-05 true 2026-10-28 false 2027-10-27 false 2029-04-30",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://endoflife.date/api/v1/products/nodejs"
         }
       ],
@@ -2246,8 +2246,8 @@
       "title": "Node.js 26 reaches end of life",
       "verification": {
         "by": "eol-generate",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-24"
+        "last_verified": "2026-12-02",
+        "next_check": "2027-01-01"
       }
     },
     {
@@ -2278,7 +2278,7 @@
       "history": [
         {
           "change": "generated from endoflife.date",
-          "date": "2026-11-24"
+          "date": "2026-12-02"
         }
       ],
       "id": "runtime/react-native-0.77-support",
@@ -2290,14 +2290,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "0.77.x | 2024-11-26 | 2025-01-21 | Unsupported",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://reactnative.dev/docs/releases"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "0.77 2025-01-21 false true 2025-04-08 true 2025-06-12",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://endoflife.date/api/v1/products/react-native"
         }
       ],
@@ -2311,8 +2311,8 @@
       "title": "React Native 0.77 is unsupported",
       "verification": {
         "by": "eol-generate",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -2343,7 +2343,7 @@
       "history": [
         {
           "change": "generated from endoflife.date",
-          "date": "2026-11-24"
+          "date": "2026-12-02"
         }
       ],
       "id": "runtime/react-native-0.78-support",
@@ -2355,14 +2355,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "0.78.x | 2025-01-15 | 2025-02-19 | Unsupported",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://reactnative.dev/docs/releases"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "0.78 2025-02-19 false true 2025-06-12 true 2025-08-12",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://endoflife.date/api/v1/products/react-native"
         }
       ],
@@ -2376,8 +2376,8 @@
       "title": "React Native 0.78 is unsupported",
       "verification": {
         "by": "eol-generate",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -2408,7 +2408,7 @@
       "history": [
         {
           "change": "generated from endoflife.date",
-          "date": "2026-11-24"
+          "date": "2026-12-02"
         }
       ],
       "id": "runtime/react-native-0.79-support",
@@ -2420,14 +2420,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "0.79.x | 2025-03-04 | 2025-04-08 | Unsupported",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://reactnative.dev/docs/releases"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "0.79 2025-04-08 false true 2025-08-12 true 2025-10-08",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://endoflife.date/api/v1/products/react-native"
         }
       ],
@@ -2441,8 +2441,8 @@
       "title": "React Native 0.79 is unsupported",
       "verification": {
         "by": "eol-generate",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -2473,7 +2473,7 @@
       "history": [
         {
           "change": "generated from endoflife.date",
-          "date": "2026-11-24"
+          "date": "2026-12-02"
         }
       ],
       "id": "runtime/react-native-0.80-support",
@@ -2485,14 +2485,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "0.80.x | 2025-05-07 | 2025-06-12 | Unsupported",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://reactnative.dev/docs/releases"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "0.80 2025-06-12 false true 2025-10-08 true 2025-12-10",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://endoflife.date/api/v1/products/react-native"
         }
       ],
@@ -2506,8 +2506,8 @@
       "title": "React Native 0.80 is unsupported",
       "verification": {
         "by": "eol-generate",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -2538,7 +2538,7 @@
       "history": [
         {
           "change": "generated from endoflife.date",
-          "date": "2026-11-24"
+          "date": "2026-12-02"
         }
       ],
       "id": "runtime/react-native-0.81-support",
@@ -2550,14 +2550,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "0.81.x | 2025-07-10 | 2025-08-12 | Unsupported",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://reactnative.dev/docs/releases"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "0.81 2025-08-12 false true 2025-12-10 true 2026-02-11",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://endoflife.date/api/v1/products/react-native"
         }
       ],
@@ -2571,8 +2571,8 @@
       "title": "React Native 0.81 is unsupported",
       "verification": {
         "by": "eol-generate",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -2603,7 +2603,7 @@
       "history": [
         {
           "change": "generated from endoflife.date",
-          "date": "2026-11-24"
+          "date": "2026-12-02"
         }
       ],
       "id": "runtime/react-native-0.82-support",
@@ -2615,14 +2615,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "0.82.x | 2025-09-01 | 2025-10-06 | Unsupported",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://reactnative.dev/docs/releases"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "0.82 2025-10-08 false true 2026-02-11 true 2026-04-07",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://endoflife.date/api/v1/products/react-native"
         }
       ],
@@ -2636,8 +2636,8 @@
       "title": "React Native 0.82 is unsupported",
       "verification": {
         "by": "eol-generate",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -2668,7 +2668,7 @@
       "history": [
         {
           "change": "generated from endoflife.date",
-          "date": "2026-11-24"
+          "date": "2026-12-02"
         }
       ],
       "id": "runtime/react-native-0.83-support",
@@ -2680,14 +2680,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "0.83.x | 2025-11-03 | 2025-12-10 | Unsupported",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://reactnative.dev/docs/releases"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "0.83 2025-12-10 false true 2026-04-07 true 2026-06-09",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://endoflife.date/api/v1/products/react-native"
         }
       ],
@@ -2701,8 +2701,8 @@
       "title": "React Native 0.83 is unsupported",
       "verification": {
         "by": "eol-generate",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -2733,7 +2733,7 @@
       "history": [
         {
           "change": "generated from endoflife.date",
-          "date": "2026-11-24"
+          "date": "2026-12-02"
         }
       ],
       "id": "runtime/react-native-0.84-support",
@@ -2745,14 +2745,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "0.84.x | 2026-01-05 | 2026-02-09 | Unsupported",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://reactnative.dev/docs/releases"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "0.84 2026-02-11 false true 2026-06-09 true 2026-08-11",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://endoflife.date/api/v1/products/react-native"
         }
       ],
@@ -2766,8 +2766,8 @@
       "title": "React Native 0.84 is unsupported",
       "verification": {
         "by": "eol-generate",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     {
@@ -2798,7 +2798,7 @@
       "history": [
         {
           "change": "generated from endoflife.date",
-          "date": "2026-11-24"
+          "date": "2026-12-02"
         }
       ],
       "id": "runtime/react-native-0.85-support",
@@ -2810,14 +2810,14 @@
           "archive": null,
           "kind": "primary",
           "quote": "0.85.x | 2026-03-02 | 2026-04-06 | Unsupported",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://reactnative.dev/docs/releases"
         },
         {
           "archive": null,
           "kind": "secondary",
           "quote": "0.85 2026-04-07 false true 2026-08-11 true 2026-10-12",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://endoflife.date/api/v1/products/react-native"
         }
       ],
@@ -2831,12 +2831,12 @@
       "title": "React Native 0.85 is unsupported",
       "verification": {
         "by": "eol-generate",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     }
   ],
-  "generated": "2026-11-24",
+  "generated": "2026-12-02",
   "schemaVersion": 1,
   "tables": {
     "action-runtimes": {
@@ -2853,6 +2853,10 @@
         {
           "change": "regenerated from the sources",
           "date": "2026-11-24"
+        },
+        {
+          "change": "regenerated from the sources",
+          "date": "2026-12-02"
         }
       ],
       "id": "action-runtimes",
@@ -3744,8 +3748,8 @@
           "action": "ruby/setup-ruby",
           "confidence": "certain",
           "major": 1,
-          "ref": "v1.344.0",
-          "source": "https://github.com/ruby/setup-ruby/blob/v1.344.0/action.yml",
+          "ref": "v1.346.0",
+          "source": "https://github.com/ruby/setup-ruby/blob/v1.346.0/action.yml",
           "uses": "ruby/setup-ruby@v1",
           "using": "node24"
         },
@@ -3998,890 +4002,890 @@
           "archive": null,
           "kind": "primary",
           "quote": "using: node12",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/checkout/blob/v2/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node16",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/checkout/blob/v3/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node20",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/checkout/blob/v4/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node24",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/checkout/blob/v5/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node24",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/checkout/blob/v6/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node24",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/checkout/blob/v7/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-node/blob/v1/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-node/blob/v2/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node16'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-node/blob/v3/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-node/blob/v4/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-node/blob/v5/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-node/blob/v6/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-node/blob/v7/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/upload-artifact/blob/v2/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node16'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/upload-artifact/blob/v3/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/upload-artifact/blob/v4/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/upload-artifact/blob/v5/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/upload-artifact/blob/v6/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/upload-artifact/blob/v7/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-java/blob/v1/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-java/blob/v2/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node16'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-java/blob/v3/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-java/blob/v4/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-java/blob/v5/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-java/blob/v6/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/download-artifact/blob/v2/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node16'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/download-artifact/blob/v3/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/download-artifact/blob/v4/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/download-artifact/blob/v5/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/download-artifact/blob/v6/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/download-artifact/blob/v7/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/download-artifact/blob/v8/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/cache/blob/v0.0.2/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/cache/blob/v1/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/cache/blob/v2/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node16'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/cache/blob/v3/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/cache/blob/v4/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/cache/blob/v5/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/cache/blob/v6/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node12",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/expo/expo-github-action/blob/v4/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node12",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/expo/expo-github-action/blob/v5/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node12",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/expo/expo-github-action/blob/v6/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node16",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/expo/expo-github-action/blob/v7/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node20",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/expo/expo-github-action/blob/v8/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node24",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/expo/expo-github-action/blob/v9/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node12",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/github-script/blob/v1/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node12",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/github-script/blob/v2/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node12",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/github-script/blob/v3/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node12",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/github-script/blob/v4/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node12",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/github-script/blob/v5/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node16",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/github-script/blob/v6/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node20",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/github-script/blob/v7/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node24",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/github-script/blob/v8/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node24",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/github-script/blob/v9/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: \"node16\"",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/softprops/action-gh-release/blob/v0.1.15/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: \"node16\"",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/softprops/action-gh-release/blob/v1/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: \"node20\"",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/softprops/action-gh-release/blob/v2/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: \"node24\"",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/softprops/action-gh-release/blob/v3/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/login-action/blob/v1/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node16'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/login-action/blob/v2/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/login-action/blob/v3/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/login-action/blob/v4/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/setup-buildx-action/blob/v1/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node16'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/setup-buildx-action/blob/v2/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/setup-buildx-action/blob/v3/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/setup-buildx-action/blob/v4/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: \"composite\"",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/gradle/actions/blob/v0/setup-gradle/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/gradle/actions/blob/v3/setup-gradle/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/gradle/actions/blob/v4/setup-gradle/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/gradle/actions/blob/v5/setup-gradle/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/gradle/actions/blob/v6/setup-gradle/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node12",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/pnpm/action-setup/blob/v1/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node16",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/pnpm/action-setup/blob/v2.4.1/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node20",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/pnpm/action-setup/blob/v3.0.0/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node20",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/pnpm/action-setup/blob/v4/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node24",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/pnpm/action-setup/blob/v5/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node24",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/pnpm/action-setup/blob/v6/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node16'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/cache/blob/v3/restore/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/cache/blob/v4/restore/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/cache/blob/v5/restore/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/cache/blob/v6/restore/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node16'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/cache/blob/v3/save/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/cache/blob/v4/save/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/cache/blob/v5/save/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/cache/blob/v6/save/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/android-actions/setup-android/blob/v1/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node16'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/android-actions/setup-android/blob/v2/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node20",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/android-actions/setup-android/blob/v3/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: node24",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/android-actions/setup-android/blob/v4/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: docker",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/build-push-action/blob/v1/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/build-push-action/blob/v2/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node16'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/build-push-action/blob/v3/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node16'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/build-push-action/blob/v4/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/build-push-action/blob/v5/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/build-push-action/blob/v6/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/build-push-action/blob/v7/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/reactivecircus/android-emulator-runner/blob/v1/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/reactivecircus/android-emulator-runner/blob/v2/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
-          "url": "https://github.com/ruby/setup-ruby/blob/v1.344.0/action.yml"
+          "retrieved": "2026-12-02",
+          "url": "https://github.com/ruby/setup-ruby/blob/v1.346.0/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node16'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/deploy-pages/blob/v1/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node16'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/deploy-pages/blob/v2/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/deploy-pages/blob/v3/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/deploy-pages/blob/v4/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/deploy-pages/blob/v5/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-python/blob/v1/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-python/blob/v2/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node16'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-python/blob/v3/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node16'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-python/blob/v4/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-python/blob/v5/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-python/blob/v6/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/setup-python/blob/v7/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: composite",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/upload-pages-artifact/blob/v0/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: composite",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/upload-pages-artifact/blob/v1/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: composite",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/upload-pages-artifact/blob/v2/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: composite",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/upload-pages-artifact/blob/v3/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: composite",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/upload-pages-artifact/blob/v4/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: composite",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/upload-pages-artifact/blob/v5/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/metadata-action/blob/v1/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/metadata-action/blob/v2/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node12'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/metadata-action/blob/v3/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node16'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/metadata-action/blob/v4/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node20'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/metadata-action/blob/v5/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: 'node24'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/docker/metadata-action/blob/v6/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: \"node16\"",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/oven-sh/setup-bun/blob/v0.1.8/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: \"node20\"",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/oven-sh/setup-bun/blob/v1/action.yml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "using: \"node24\"",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/oven-sh/setup-bun/blob/v2/action.yml"
         }
       ],
       "title": "JavaScript action runtimes by major version",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-08"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-16"
       }
     },
     "billing-versions": {
@@ -4894,6 +4898,10 @@
         {
           "change": "ranges extended to the versions published since the first measurement",
           "date": "2026-11-24"
+        },
+        {
+          "change": "ranges extended to the versions published since 2026-11-24",
+          "date": "2026-12-02"
         }
       ],
       "id": "billing-versions",
@@ -4951,9 +4959,9 @@
           "from": "15.4.0",
           "overridable": false,
           "package": "react-native-iap",
-          "range": "react-native-iap@15.4.0 - 17.4.1",
+          "range": "react-native-iap@15.4.0 - 17.6.2",
           "source": "https://repo1.maven.org/maven2/io/github/hyochan/openiap/openiap-google/2.3.0/openiap-google-2.3.0.pom",
-          "to": "17.4.1",
+          "to": "17.6.2",
           "via": "openiap-versions.json google 2.3.0, io.github.hyochan.openiap:openiap-google 2.3.0"
         },
         {
@@ -5019,9 +5027,9 @@
           "from": "4.4.0",
           "overridable": false,
           "package": "expo-iap",
-          "range": "expo-iap@4.4.0 - 6.5.1",
+          "range": "expo-iap@4.4.0 - 6.7.2",
           "source": "https://repo1.maven.org/maven2/io/github/hyochan/openiap/openiap-google/2.3.0/openiap-google-2.3.0.pom",
-          "to": "6.5.1",
+          "to": "6.7.2",
           "via": "openiap-versions.json google 2.3.0, io.github.hyochan.openiap:openiap-google 2.3.0"
         },
         {
@@ -5078,9 +5086,9 @@
           "from": "9.0.0",
           "overridable": false,
           "package": "react-native-purchases",
-          "range": "react-native-purchases@9.0.0 - 10.16.1",
+          "range": "react-native-purchases@9.0.0 - 10.16.2",
           "source": "https://repo1.maven.org/maven2/com/revenuecat/purchases/purchases/9.1.0/purchases-9.1.0.pom",
-          "to": "10.16.1",
+          "to": "10.16.2",
           "via": "purchases-hybrid-common 15.0.0, com.revenuecat.purchases:purchases 9.1.0"
         },
         {
@@ -5092,9 +5100,9 @@
           "from": "11.0.0",
           "overridable": false,
           "package": "react-native-purchases",
-          "range": "react-native-purchases@11.0.0 - 11.0.4",
+          "range": "react-native-purchases@11.0.0 - 12.1.0",
           "source": "https://repo1.maven.org/maven2/com/revenuecat/purchases/purchases/11.0.0/purchases-11.0.0.pom",
-          "to": "11.0.4",
+          "to": "12.1.0",
           "via": "purchases-hybrid-common 20.1.0, com.revenuecat.purchases:purchases 11.0.0"
         }
       ],
@@ -5103,99 +5111,99 @@
           "archive": null,
           "kind": "primary",
           "quote": "RNIap_playBillingSdkVersion=6.0.1",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/react-native-iap@12.12.2/android/gradle.properties"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "RNIap_playBillingSdkVersion=7.0.0",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/react-native-iap@12.15.0/android/gradle.properties"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "// Google Play Billing Library implementation 'com.android.billingclient:billing-ktx:8.0.0'",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/react-native-iap@14.0.0/android/build.gradle"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "com.android.billingclient billing 9.1.0",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://repo1.maven.org/maven2/io/github/hyochan/openiap/openiap-google/2.3.0/openiap-google-2.3.0.pom"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "implementation \"com.android.billingclient:billing-ktx:7.0.0\"",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/expo-iap@2.0.0/android/build.gradle"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "useCoreDependencies() useExpoPublishing()",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/expo-iap@2.3.0/android/build.gradle"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "implementation \"com.android.billingclient:billing-ktx:7.0.0\"",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/expo-iap@2.3.1/android/build.gradle"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "implementation \"com.android.billingclient:billing-ktx:8.0.0\"",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/expo-iap@2.7.0/android/build.gradle"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "com.android.billingclient billing 5.2.1",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://repo1.maven.org/maven2/com/revenuecat/purchases/purchases/6.9.6/purchases-6.9.6.pom"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "com.android.billingclient billing 6.1.0",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://repo1.maven.org/maven2/com/revenuecat/purchases/purchases/7.3.3/purchases-7.3.3.pom"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "com.android.billingclient billing 7.0.0",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://repo1.maven.org/maven2/com/revenuecat/purchases/purchases/8.3.1/purchases-8.3.1.pom"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "com.android.billingclient billing 8.0.0",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://repo1.maven.org/maven2/com/revenuecat/purchases/purchases/9.1.0/purchases-9.1.0.pom"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "com.android.billingclient billing 9.1.0",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://repo1.maven.org/maven2/com/revenuecat/purchases/purchases/11.0.0/purchases-11.0.0.pom"
         }
       ],
       "title": "Google Play Billing Library version per IAP package version",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-08"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-16"
       }
     },
     "eas-android-images": {
@@ -5372,22 +5380,22 @@
           "archive": null,
           "kind": "primary",
           "quote": "ubuntu-26.04-jdk-17-ndk-r27b-sdk-58",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/expo/expo/blob/main/docs/pages/build-reference/infrastructure.mdx"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "SDK aliases will be updated with every new SDK release.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/expo/expo/blob/main/docs/pages/build-reference/infrastructure.mdx"
         }
       ],
       "title": "EAS Build Android images and their NDK",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     "eas-images": {
@@ -5618,22 +5626,22 @@
           "archive": null,
           "kind": "primary",
           "quote": "If you do not provide image in eas.json, your build by default will use the auto alias.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://docs.expo.dev/build-reference/infrastructure/"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "SDK aliases will be updated with every new SDK release.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://docs.expo.dev/build-reference/infrastructure/"
         }
       ],
       "title": "EAS Build iOS images and their Xcode",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     "expo-sdk-defaults": {
@@ -5787,98 +5795,98 @@
           "archive": null,
           "kind": "primary",
           "quote": "compileSdkVersion = Integer.parseInt(findProperty('android.compileSdkVersion') ?: '35') targetSdkVersion = Integer.parseInt(findProperty('android.targetSdkVersion') ?: '34')",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/expo-template-bare-minimum@52.0.79/android/build.gradle"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "targetSdk = \"35\" compileSdk = \"35\"",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/react-native@0.79.6/gradle/libs.versions.toml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "targetSdk = \"36\" compileSdk = \"36\"",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/react-native@0.81.5/gradle/libs.versions.toml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "targetSdk = \"36\" compileSdk = \"36\"",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/react-native@0.83.10/gradle/libs.versions.toml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "targetSdk = \"36\" compileSdk = \"36\"",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/react-native@0.85.3/gradle/libs.versions.toml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "targetSdk = \"36\" compileSdk = \"36\"",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/react-native@0.86.3/gradle/libs.versions.toml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "targetSdk = \"36\" compileSdk = \"37\"",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/react-native@0.88.1/gradle/libs.versions.toml"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "getVersionOrDefault(\"compileSdk\", \"35\")) } val targetSdk = extra.setIfNotExist(\"targetSdkVersion\") { Integer.parseInt(versionCatalogs.getVersionOrDefault(\"targetSdk\", \"35\"))",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/expo-modules-autolinking@2.1.15/android/expo-gradle-plugin/expo-autolinking-plugin/src/main/kotlin/expo/modules/plugin/ExpoRootProjectPlugin.kt"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "getVersionOrDefault(\"compileSdk\", \"35\")) } val targetSdk = extra.setIfNotExist(\"targetSdkVersion\") { Integer.parseInt(versionCatalogs.getVersionOrDefault(\"targetSdk\", \"35\"))",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/expo-modules-autolinking@3.0.28/android/expo-gradle-plugin/expo-autolinking-plugin/src/main/kotlin/expo/modules/plugin/ExpoRootProjectPlugin.kt"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "getVersionOrDefault(\"compileSdk\", \"35\")) } val targetSdk = extra.setIfNotExist(\"targetSdkVersion\") { Integer.parseInt(versionCatalogs.getVersionOrDefault(\"targetSdk\", \"35\"))",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/expo-modules-autolinking@55.0.28/android/expo-gradle-plugin/expo-autolinking-plugin/src/main/kotlin/expo/modules/plugin/ExpoRootProjectPlugin.kt"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "getVersionOrDefault(\"compileSdk\", \"35\")) } val targetSdk = extra.setIfNotExist(\"targetSdkVersion\") { Integer.parseInt(versionCatalogs.getVersionOrDefault(\"targetSdk\", \"35\"))",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/expo-modules-autolinking@56.0.24/android/expo-gradle-plugin/expo-autolinking-plugin/src/main/kotlin/expo/modules/plugin/ExpoRootProjectPlugin.kt"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "getVersionOrDefault(\"compileSdk\", \"35\")) } val targetSdk = extra.setIfNotExist(\"targetSdkVersion\") { Integer.parseInt(versionCatalogs.getVersionOrDefault(\"targetSdk\", \"35\"))",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/expo-modules-autolinking@57.0.17/android/expo-gradle-plugin/expo-autolinking-plugin/src/main/kotlin/expo/modules/plugin/ExpoRootProjectPlugin.kt"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "getVersionOrDefault(\"compileSdk\", \"37\")) } val targetSdk = extra.setIfNotExist(\"targetSdkVersion\") { Integer.parseInt(versionCatalogs.getVersionOrDefault(\"targetSdk\", \"36\"))",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://cdn.jsdelivr.net/npm/expo-modules-autolinking@58.0.17/android/expo-gradle-plugin/expo-autolinking-plugin/src/main/kotlin/expo/modules/plugin/ExpoRootProjectPlugin.kt"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "When using the auto alias, the build image will be selected based on the project configuration, Expo SDK version, and React Native version.",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://docs.expo.dev/build-reference/infrastructure/"
         },
         {
@@ -5934,8 +5942,8 @@
       "title": "Expo SDK defaults for Android SDK levels, the EAS iOS image and the iOS deployment target",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-08"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-16"
       }
     },
     "flutter-sdk-defaults": {
@@ -6073,99 +6081,99 @@
           "archive": null,
           "kind": "primary",
           "quote": "static int targetSdkVersion = 33",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/flutter/flutter/blob/3.16.9/packages/flutter_tools/gradle/src/main/groovy/flutter.groovy"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "static int targetSdkVersion = 33",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/flutter/flutter/blob/3.19.6/packages/flutter_tools/gradle/src/main/groovy/flutter.groovy"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "public final int targetSdkVersion = 34",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/flutter/flutter/blob/3.22.3/packages/flutter_tools/gradle/src/main/groovy/flutter.groovy"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "public final int targetSdkVersion = 34",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/flutter/flutter/blob/3.24.5/packages/flutter_tools/gradle/src/main/groovy/flutter.groovy"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "public final int targetSdkVersion = 35",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/flutter/flutter/blob/3.27.4/packages/flutter_tools/gradle/src/main/groovy/flutter.groovy"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "public final int targetSdkVersion = 35",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/flutter/flutter/blob/3.29.3/packages/flutter_tools/gradle/src/main/groovy/flutter.groovy"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "val targetSdkVersion: Int = 35",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/flutter/flutter/blob/3.32.8/packages/flutter_tools/gradle/src/main/kotlin/FlutterExtension.kt"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "val targetSdkVersion: Int = 36",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/flutter/flutter/blob/3.35.7/packages/flutter_tools/gradle/src/main/kotlin/FlutterExtension.kt"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "val targetSdkVersion: Int = 36",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/flutter/flutter/blob/3.38.10/packages/flutter_tools/gradle/src/main/kotlin/FlutterExtension.kt"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "val targetSdkVersion: Int = 36",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/flutter/flutter/blob/3.41.9/packages/flutter_tools/gradle/src/main/kotlin/FlutterExtension.kt"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "val targetSdkVersion: Int = 36",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/flutter/flutter/blob/3.44.9/packages/flutter_tools/gradle/src/main/kotlin/FlutterExtension.kt"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "val targetSdkVersion: Int = 36",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/flutter/flutter/blob/3.47.9/packages/flutter_tools/gradle/src/main/kotlin/FlutterExtension.kt"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "val targetSdkVersion: Int = 36",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/flutter/flutter/blob/3.50.1/packages/flutter_tools/gradle/src/main/kotlin/FlutterExtension.kt"
         }
       ],
       "title": "Default Android SDK levels of Flutter stable releases",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     "gha-runner-xcode": {
@@ -6417,78 +6425,78 @@
           "archive": null,
           "kind": "primary",
           "quote": "xcode-27 or xcode-27-xlarge",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "27.1 (default) | 27A9275",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/images/macos/xcode-27-arm64-Readme.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "macos-latest-large, macos-26-intel, macos-26-large",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "26.6 (default) | 17F113",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/images/macos/macos-26-Readme.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "macos-latest, macos-26 or macos-26-xlarge",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "26.6 (default) | 17F113",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/images/macos/macos-26-arm64-Readme.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "macos-15-large, or macos-15-intel",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "16.4 (default) | 16F6",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/images/macos/macos-15-Readme.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "macos-15, or macos-15-xlarge",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "16.4 (default) | 16F6",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/images/macos/macos-15-arm64-Readme.md"
         }
       ],
       "title": "GitHub-hosted macOS runner labels and their Xcode",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     },
     "ndk-on-runners": {
@@ -6789,148 +6797,148 @@
           "archive": null,
           "kind": "primary",
           "quote": "ubuntu-latest or ubuntu-26.04",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "27.3.13750724 (default) 29.0.14206865 30.0.16248370",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/images/ubuntu/Ubuntu2604-Readme.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "ubuntu-24.04",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "27.3.13750724 (default) 29.0.14206865 30.0.16248370",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/images/ubuntu/Ubuntu2404-Readme.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "ubuntu-22.04",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "27.3.13750724 (default) 29.0.14206865 30.0.16248370",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/images/ubuntu/Ubuntu2204-Readme.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "xcode-27 or xcode-27-xlarge",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "27.3.13750724 (default) 28.2.13676358 29.0.14206865",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/images/macos/xcode-27-arm64-Readme.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "macos-latest-large, macos-26-intel, macos-26-large",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "27.3.13750724 (default) 28.2.13676358 29.0.14206865",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/images/macos/macos-26-Readme.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "macos-latest, macos-26 or macos-26-xlarge",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "27.3.13750724 (default) 28.2.13676358 29.0.14206865",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/images/macos/macos-26-arm64-Readme.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "macos-15-large, or macos-15-intel",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "27.3.13750724 (default) 28.2.13676358 29.0.14206865",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/images/macos/macos-15-Readme.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "macos-15, or macos-15-xlarge",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "27.3.13750724 (default) 28.2.13676358 29.0.14206865",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/images/macos/macos-15-arm64-Readme.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "windows-latest, windows-2025, or windows-2025-vs2026",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "27.3.13750724 29.0.14206865 30.0.16248370",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/images/windows/Windows2025-VS2026-Readme.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "windows-2022",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/README.md"
         },
         {
           "archive": null,
           "kind": "primary",
           "quote": "27.3.13750724 29.0.14206865 30.0.16248370",
-          "retrieved": "2026-11-24",
+          "retrieved": "2026-12-02",
           "url": "https://github.com/actions/runner-images/blob/main/images/windows/Windows2022-Readme.md"
         }
       ],
       "title": "GitHub-hosted runner labels and their Android NDKs",
       "verification": {
         "by": "guptaaman678",
-        "last_verified": "2026-11-24",
-        "next_check": "2026-12-01"
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-09"
       }
     }
   }
